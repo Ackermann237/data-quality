@@ -1,0 +1,751 @@
+batch_number,batch_date,product_name,brand,oil_type,production_line,operator,batch_size,fill_volume_ml,is_conform,defect_type,defect_count,release_delay_hours,oqd,drift_event
+LOT-20260428-754,2026-04-28,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Martin,1028,97.08,True,,0,17.4,True,True
+LOT-20260429-532,2026-04-29,Chanel Chance,Chanel,Eau de Toilette,Ligne B,M. Martin,865,97.06,True,,0,24.1,False,True
+LOT-20260430-529,2026-04-30,Chanel Chance,Chanel,Eau de Toilette,Ligne B,Mme. Chen,1251,99.59,True,,0,17.1,True,False
+LOT-20260501-448,2026-05-01,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Mbaye,1369,101.72,True,,0,21.1,True,False
+LOT-20260502-967,2026-05-02,Chanel Chance,Chanel,Eau de Toilette,Ligne D,M. Dupont,1504,99.93,True,,0,20.2,True,False
+LOT-20260503-665,2026-05-03,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Dupont,1400,99.75,True,,0,16.1,True,False
+LOT-20260504-777,2026-05-04,Chanel Chance,Chanel,Eau de Toilette,Ligne D,M. Mbaye,1266,100.68,True,,0,10.3,True,False
+LOT-20260505-564,2026-05-05,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Martin,2101,98.28,True,,0,15.8,True,False
+LOT-20260506-750,2026-05-06,Chanel Chance,Chanel,Eau de Toilette,Ligne B,M. Mbaye,1150,98.93,True,,0,19.3,True,False
+LOT-20260507-963,2026-05-07,Chanel Chance,Chanel,Eau de Toilette,Ligne C,M. Dupont,2373,99.0,True,,0,12.4,True,False
+LOT-20260508-316,2026-05-08,Chanel Chance,Chanel,Eau de Toilette,Ligne D,Mme. Laurent,1961,100.99,True,,0,17.1,True,False
+LOT-20260509-371,2026-05-09,Chanel Chance,Chanel,Eau de Toilette,Ligne D,M. Mbaye,1085,100.12,True,,0,12.3,True,False
+LOT-20260510-324,2026-05-10,Chanel Chance,Chanel,Eau de Toilette,Ligne B,Mme. Chen,1083,99.16,True,,0,18.4,True,False
+LOT-20260511-710,2026-05-11,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Dupont,930,99.18,True,,0,19.5,True,False
+LOT-20260512-798,2026-05-12,Chanel Chance,Chanel,Eau de Toilette,Ligne B,Mme. Chen,1899,99.79,True,,0,16.8,True,False
+LOT-20260513-103,2026-05-13,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Mbaye,2278,99.28,True,,0,25.4,False,False
+LOT-20260514-961,2026-05-14,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Martin,2108,99.69,True,,0,13.8,True,False
+LOT-20260515-431,2026-05-15,Chanel Chance,Chanel,Eau de Toilette,Ligne C,Mme. Laurent,1800,98.98,True,,0,13.1,True,True
+LOT-20260516-159,2026-05-16,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Martin,1293,100.61,True,,0,10.2,True,False
+LOT-20260517-884,2026-05-17,Chanel Chance,Chanel,Eau de Toilette,Ligne D,Mme. Laurent,1057,98.91,True,,0,18.8,True,False
+LOT-20260518-652,2026-05-18,Chanel Chance,Chanel,Eau de Toilette,Ligne C,Mme. Chen,2346,100.29,True,,0,18.7,True,False
+LOT-20260519-629,2026-05-19,Chanel Chance,Chanel,Eau de Toilette,Ligne B,M. Martin,1724,99.63,True,,0,16.8,True,False
+LOT-20260520-325,2026-05-20,Chanel Chance,Chanel,Eau de Toilette,Ligne C,M. Dupont,814,98.95,True,,0,15.1,True,False
+LOT-20260521-626,2026-05-21,Chanel Chance,Chanel,Eau de Toilette,Ligne D,Mme. Laurent,1287,99.62,True,,0,22.2,True,False
+LOT-20260522-903,2026-05-22,Chanel Chance,Chanel,Eau de Toilette,Ligne D,Mme. Chen,1768,99.97,True,,0,10.9,True,False
+LOT-20260523-578,2026-05-23,Chanel Chance,Chanel,Eau de Toilette,Ligne C,M. Dupont,2293,100.41,True,,0,16.5,True,False
+LOT-20260524-354,2026-05-24,Chanel Chance,Chanel,Eau de Toilette,Ligne B,M. Dupont,1192,99.41,True,,0,20.4,True,False
+LOT-20260525-553,2026-05-25,Chanel Chance,Chanel,Eau de Toilette,Ligne A,M. Dupont,2454,100.88,True,,0,21.7,True,False
+LOT-20260526-871,2026-05-26,Chanel Chance,Chanel,Eau de Toilette,Ligne A,Mme. Laurent,1284,99.31,True,,0,16.8,True,False
+LOT-20260527-488,2026-05-27,Chanel Chance,Chanel,Eau de Toilette,Ligne D,M. Martin,804,100.03,True,,0,21.9,True,False
+LOT-20260428-777,2026-04-28,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne A,M. Mbaye,2271,99.31,True,,0,17.3,True,False
+LOT-20260429-158,2026-04-29,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne A,Mme. Laurent,902,99.12,True,,0,13.2,True,False
+LOT-20260430-170,2026-04-30,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,M. Martin,2018,101.01,True,,0,23.4,True,False
+LOT-20260501-708,2026-05-01,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne C,Mme. Laurent,881,99.86,True,,0,22.0,True,False
+LOT-20260502-785,2026-05-02,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne D,M. Mbaye,2266,100.05,True,,0,15.4,True,False
+LOT-20260503-869,2026-05-03,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,M. Martin,948,97.84,True,,0,24.2,False,True
+LOT-20260504-371,2026-05-04,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,Mme. Chen,1071,100.35,True,,0,24.3,False,False
+LOT-20260505-953,2026-05-05,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne C,M. Dupont,1912,98.02,False,Dosage hors tolérance,71,21.3,False,False
+LOT-20260506-999,2026-05-06,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne C,M. Martin,1075,100.46,True,,0,16.8,True,False
+LOT-20260507-315,2026-05-07,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne C,M. Dupont,2269,100.26,True,,0,10.0,True,False
+LOT-20260508-194,2026-05-08,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne C,Mme. Laurent,2099,99.6,True,,0,19.4,True,False
+LOT-20260509-859,2026-05-09,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,M. Martin,1704,101.11,True,,0,15.9,True,False
+LOT-20260510-136,2026-05-10,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne A,M. Mbaye,1556,99.0,True,,0,16.0,True,False
+LOT-20260511-315,2026-05-11,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne D,M. Martin,2196,100.34,True,,0,19.3,True,False
+LOT-20260512-867,2026-05-12,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,Mme. Chen,1116,99.31,True,,0,20.1,True,False
+LOT-20260513-125,2026-05-13,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,M. Mbaye,1167,99.91,True,,0,21.9,True,False
+LOT-20260514-263,2026-05-14,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,Mme. Chen,2412,99.32,True,,0,16.7,True,False
+LOT-20260515-458,2026-05-15,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne D,M. Mbaye,1425,100.06,True,,0,12.1,True,False
+LOT-20260516-385,2026-05-16,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne C,M. Dupont,942,100.02,True,,0,19.0,True,False
+LOT-20260517-218,2026-05-17,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne D,M. Mbaye,1334,100.47,True,,0,17.1,True,False
+LOT-20260518-846,2026-05-18,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,M. Mbaye,2410,98.97,True,,0,16.3,True,False
+LOT-20260519-145,2026-05-19,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,M. Mbaye,2251,99.75,True,,0,14.8,True,False
+LOT-20260520-541,2026-05-20,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne A,M. Mbaye,943,100.29,True,,0,19.6,True,False
+LOT-20260521-619,2026-05-21,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne B,Mme. Chen,1433,101.34,True,,0,18.7,True,False
+LOT-20260522-780,2026-05-22,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne A,M. Mbaye,1576,100.61,True,,0,17.7,True,False
+LOT-20260523-393,2026-05-23,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne D,Mme. Laurent,1230,98.54,True,,0,17.9,True,False
+LOT-20260524-623,2026-05-24,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne C,M. Martin,1769,100.51,True,,0,27.9,False,False
+LOT-20260525-779,2026-05-25,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne C,Mme. Laurent,2096,99.44,True,,0,19.2,True,False
+LOT-20260526-925,2026-05-26,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne D,M. Martin,1207,99.52,False,Dosage hors tolérance,30,13.3,False,False
+LOT-20260527-299,2026-05-27,Chanel Chance Eau Vive,Chanel,Eau de Toilette,Ligne A,M. Dupont,2271,100.91,True,,0,21.0,True,False
+LOT-20260428-897,2026-04-28,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne B,M. Dupont,1670,100.94,True,,0,14.4,True,False
+LOT-20260429-567,2026-04-29,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne D,M. Martin,1073,101.29,False,Fuite flacon,40,12.4,False,False
+LOT-20260430-556,2026-04-30,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,M. Martin,1125,100.44,True,,0,26.8,False,False
+LOT-20260501-596,2026-05-01,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,M. Mbaye,2083,99.15,True,,0,15.7,True,False
+LOT-20260502-653,2026-05-02,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne A,Mme. Chen,965,99.81,True,,0,16.0,True,False
+LOT-20260503-517,2026-05-03,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne A,M. Martin,1477,98.68,True,,0,18.3,True,False
+LOT-20260504-489,2026-05-04,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne D,M. Martin,1776,96.03,True,,0,19.9,True,True
+LOT-20260505-865,2026-05-05,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne D,Mme. Chen,2304,99.37,True,,0,24.2,False,False
+LOT-20260506-129,2026-05-06,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne D,Mme. Laurent,1596,99.55,True,,0,16.7,True,False
+LOT-20260507-737,2026-05-07,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne D,Mme. Laurent,1893,97.64,True,,0,13.1,True,True
+LOT-20260508-987,2026-05-08,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,Mme. Chen,1745,99.94,True,,0,23.2,True,False
+LOT-20260509-384,2026-05-09,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne A,M. Mbaye,2340,98.64,True,,0,18.7,True,False
+LOT-20260510-329,2026-05-10,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne B,Mme. Laurent,2131,100.67,True,,0,21.1,True,False
+LOT-20260511-959,2026-05-11,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne B,Mme. Chen,841,98.75,True,,0,12.7,True,False
+LOT-20260512-816,2026-05-12,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne A,Mme. Laurent,1324,100.09,True,,0,19.2,True,False
+LOT-20260513-418,2026-05-13,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne D,Mme. Chen,1021,100.63,True,,0,19.4,True,False
+LOT-20260514-832,2026-05-14,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,M. Martin,1206,99.65,True,,0,18.9,True,False
+LOT-20260515-924,2026-05-15,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,M. Dupont,1047,100.3,True,,0,15.1,True,False
+LOT-20260516-618,2026-05-16,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,Mme. Chen,2126,101.84,True,,0,19.9,True,False
+LOT-20260517-824,2026-05-17,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne D,Mme. Chen,1113,99.28,False,Couleur non conforme,31,20.6,False,False
+LOT-20260518-945,2026-05-18,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,Mme. Chen,2297,99.04,True,,0,21.1,True,False
+LOT-20260519-349,2026-05-19,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,Mme. Laurent,2336,101.04,True,,0,14.7,True,False
+LOT-20260520-599,2026-05-20,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,M. Martin,1234,100.53,True,,0,19.7,True,False
+LOT-20260521-110,2026-05-21,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne B,Mme. Chen,1858,100.24,True,,0,25.6,False,False
+LOT-20260522-761,2026-05-22,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne B,M. Mbaye,2257,100.1,True,,0,15.0,True,False
+LOT-20260523-779,2026-05-23,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,M. Mbaye,1991,99.34,True,,0,14.7,True,False
+LOT-20260524-819,2026-05-24,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne A,M. Martin,1729,99.69,True,,0,19.4,True,False
+LOT-20260525-880,2026-05-25,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne C,M. Dupont,2213,99.94,True,,0,21.3,True,False
+LOT-20260526-952,2026-05-26,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne B,M. Mbaye,1197,99.87,True,,0,23.8,True,False
+LOT-20260527-146,2026-05-27,Chanel Chance Eau Fraiche,Chanel,Eau de Toilette,Ligne D,M. Dupont,911,99.99,True,,0,28.9,False,False
+LOT-20260428-993,2026-04-28,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,M. Mbaye,825,100.47,True,,0,14.6,True,False
+LOT-20260429-982,2026-04-29,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,Mme. Laurent,1778,98.71,True,,0,19.9,True,False
+LOT-20260430-252,2026-04-30,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne B,M. Martin,2461,99.63,False,Fuite flacon,78,20.9,False,False
+LOT-20260501-489,2026-05-01,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,M. Martin,1722,100.18,True,,0,17.7,True,False
+LOT-20260502-857,2026-05-02,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne B,Mme. Laurent,1003,99.03,True,,0,11.9,True,False
+LOT-20260503-277,2026-05-03,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne C,M. Dupont,1930,99.15,True,,0,21.4,True,False
+LOT-20260504-337,2026-05-04,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne C,M. Martin,1390,100.37,True,,0,13.0,True,False
+LOT-20260505-777,2026-05-05,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne C,Mme. Laurent,2446,100.06,True,,0,19.5,True,False
+LOT-20260506-173,2026-05-06,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne C,Mme. Chen,922,99.1,True,,0,18.6,True,False
+LOT-20260507-227,2026-05-07,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne D,Mme. Chen,1759,100.25,True,,0,13.4,True,False
+LOT-20260508-182,2026-05-08,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,Mme. Laurent,2024,97.37,True,,0,20.2,True,True
+LOT-20260509-790,2026-05-09,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,Mme. Laurent,1978,100.39,True,,0,22.2,True,False
+LOT-20260510-581,2026-05-10,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne D,M. Dupont,1862,99.31,True,,0,14.2,True,False
+LOT-20260511-581,2026-05-11,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne D,Mme. Chen,1512,100.23,True,,0,20.1,True,False
+LOT-20260512-395,2026-05-12,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne C,M. Mbaye,2156,100.73,True,,0,33.4,False,False
+LOT-20260513-431,2026-05-13,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne D,Mme. Chen,1037,100.36,True,,0,22.5,True,False
+LOT-20260514-155,2026-05-14,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,Mme. Laurent,1184,100.89,True,,0,20.6,True,False
+LOT-20260515-373,2026-05-15,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,M. Martin,1924,99.54,True,,0,21.0,True,False
+LOT-20260516-918,2026-05-16,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne B,M. Dupont,1290,99.19,True,,0,17.1,True,False
+LOT-20260517-572,2026-05-17,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne C,Mme. Chen,1040,99.27,True,,0,18.3,True,False
+LOT-20260518-954,2026-05-18,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne B,M. Dupont,1788,101.6,True,,0,10.5,True,False
+LOT-20260519-382,2026-05-19,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,M. Mbaye,2382,100.46,True,,0,11.5,True,False
+LOT-20260520-843,2026-05-20,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne D,M. Martin,1411,99.7,True,,0,22.4,True,False
+LOT-20260521-595,2026-05-21,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne B,Mme. Laurent,1506,100.31,True,,0,13.7,True,False
+LOT-20260522-685,2026-05-22,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne D,Mme. Chen,1584,99.7,True,,0,20.7,True,False
+LOT-20260523-779,2026-05-23,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne C,M. Dupont,2422,99.9,True,,0,18.9,True,False
+LOT-20260524-995,2026-05-24,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne B,M. Dupont,1701,100.45,True,,0,15.4,True,False
+LOT-20260525-580,2026-05-25,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne C,M. Martin,2400,101.55,True,,0,20.5,True,False
+LOT-20260526-489,2026-05-26,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,Mme. Laurent,1448,98.77,True,,0,18.7,True,False
+LOT-20260527-746,2026-05-27,Chanel Chance Eau Tendre,Chanel,Eau de Toilette,Ligne A,M. Dupont,2201,99.97,True,,0,21.4,True,False
+LOT-20260428-554,2026-04-28,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,M. Mbaye,1140,99.77,True,,0,17.5,True,False
+LOT-20260429-483,2026-04-29,Chance Parfum for women,Chanel,Eau de Parfum,Ligne B,Mme. Laurent,1682,100.44,True,,0,21.5,True,False
+LOT-20260430-180,2026-04-30,Chance Parfum for women,Chanel,Eau de Parfum,Ligne B,Mme. Laurent,2048,99.16,True,,0,16.7,True,False
+LOT-20260501-572,2026-05-01,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,M. Martin,2106,99.38,True,,0,15.4,True,False
+LOT-20260502-261,2026-05-02,Chance Parfum for women,Chanel,Eau de Parfum,Ligne D,M. Mbaye,951,101.26,True,,0,19.6,True,False
+LOT-20260503-567,2026-05-03,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,M. Martin,1418,98.88,True,,0,21.7,True,False
+LOT-20260504-402,2026-05-04,Chance Parfum for women,Chanel,Eau de Parfum,Ligne A,M. Martin,2232,102.18,True,,0,22.1,True,False
+LOT-20260505-863,2026-05-05,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,Mme. Laurent,1817,99.19,True,,0,16.1,True,False
+LOT-20260506-751,2026-05-06,Chance Parfum for women,Chanel,Eau de Parfum,Ligne B,M. Dupont,1189,101.19,True,,0,15.2,True,False
+LOT-20260507-742,2026-05-07,Chance Parfum for women,Chanel,Eau de Parfum,Ligne B,M. Dupont,2123,98.33,True,,0,21.1,True,True
+LOT-20260508-402,2026-05-08,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,M. Martin,1469,98.93,True,,0,17.8,True,False
+LOT-20260509-613,2026-05-09,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,M. Mbaye,1358,97.16,True,,0,13.9,True,False
+LOT-20260510-923,2026-05-10,Chance Parfum for women,Chanel,Eau de Parfum,Ligne D,M. Martin,1035,99.37,True,,0,13.0,True,False
+LOT-20260511-474,2026-05-11,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,M. Martin,984,100.82,True,,0,12.3,True,False
+LOT-20260512-490,2026-05-12,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,M. Martin,2484,99.52,True,,0,18.5,True,False
+LOT-20260513-326,2026-05-13,Chance Parfum for women,Chanel,Eau de Parfum,Ligne D,M. Dupont,2126,101.48,True,,0,12.3,True,False
+LOT-20260514-243,2026-05-14,Chance Parfum for women,Chanel,Eau de Parfum,Ligne B,Mme. Chen,892,100.73,True,,0,18.0,True,False
+LOT-20260515-564,2026-05-15,Chance Parfum for women,Chanel,Eau de Parfum,Ligne B,Mme. Chen,1559,99.46,True,,0,19.8,True,False
+LOT-20260516-770,2026-05-16,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,Mme. Laurent,1002,100.27,True,,0,15.6,True,False
+LOT-20260517-554,2026-05-17,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,M. Dupont,1710,100.41,True,,0,16.5,True,False
+LOT-20260518-507,2026-05-18,Chance Parfum for women,Chanel,Eau de Parfum,Ligne B,M. Martin,1365,99.71,True,,0,20.6,True,False
+LOT-20260519-121,2026-05-19,Chance Parfum for women,Chanel,Eau de Parfum,Ligne A,M. Martin,903,101.01,True,,0,13.0,True,False
+LOT-20260520-312,2026-05-20,Chance Parfum for women,Chanel,Eau de Parfum,Ligne A,M. Mbaye,2000,102.08,True,,0,10.2,True,False
+LOT-20260521-979,2026-05-21,Chance Parfum for women,Chanel,Eau de Parfum,Ligne A,Mme. Laurent,1096,99.92,True,,0,20.4,True,False
+LOT-20260522-115,2026-05-22,Chance Parfum for women,Chanel,Eau de Parfum,Ligne A,Mme. Laurent,1533,99.96,True,,0,15.5,True,False
+LOT-20260523-859,2026-05-23,Chance Parfum for women,Chanel,Eau de Parfum,Ligne A,Mme. Chen,1662,100.08,True,,0,16.0,True,False
+LOT-20260524-615,2026-05-24,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,Mme. Chen,1253,99.07,True,,0,21.4,True,False
+LOT-20260525-758,2026-05-25,Chance Parfum for women,Chanel,Eau de Parfum,Ligne D,Mme. Chen,863,100.26,True,,0,15.2,True,False
+LOT-20260526-175,2026-05-26,Chance Parfum for women,Chanel,Eau de Parfum,Ligne C,Mme. Chen,965,100.37,True,,0,19.2,True,False
+LOT-20260527-711,2026-05-27,Chance Parfum for women,Chanel,Eau de Parfum,Ligne A,M. Martin,1886,100.66,True,,0,20.5,True,False
+LOT-20260428-838,2026-04-28,Dior Dior Dior for women,Dior,,Ligne D,Mme. Chen,1240,99.72,True,,0,15.8,True,False
+LOT-20260429-847,2026-04-29,Dior Dior Dior for women,Dior,,Ligne D,M. Dupont,994,100.41,True,,0,20.4,True,False
+LOT-20260430-193,2026-04-30,Dior Dior Dior for women,Dior,,Ligne A,M. Martin,974,99.58,True,,0,18.5,True,False
+LOT-20260501-675,2026-05-01,Dior Dior Dior for women,Dior,,Ligne D,M. Dupont,1950,100.64,True,,0,15.6,True,False
+LOT-20260502-394,2026-05-02,Dior Dior Dior for women,Dior,,Ligne D,Mme. Laurent,2029,100.04,True,,0,17.2,True,False
+LOT-20260503-967,2026-05-03,Dior Dior Dior for women,Dior,,Ligne B,Mme. Chen,1021,99.88,True,,0,22.4,True,False
+LOT-20260504-965,2026-05-04,Dior Dior Dior for women,Dior,,Ligne A,M. Martin,1948,100.98,True,,0,21.3,True,False
+LOT-20260505-773,2026-05-05,Dior Dior Dior for women,Dior,,Ligne C,M. Mbaye,2498,100.57,True,,0,18.1,True,False
+LOT-20260506-106,2026-05-06,Dior Dior Dior for women,Dior,,Ligne A,M. Dupont,1171,100.61,True,,0,16.8,True,False
+LOT-20260507-864,2026-05-07,Dior Dior Dior for women,Dior,,Ligne C,M. Martin,1886,100.18,True,,0,17.5,True,False
+LOT-20260508-710,2026-05-08,Dior Dior Dior for women,Dior,,Ligne A,M. Mbaye,973,99.73,True,,0,20.4,True,False
+LOT-20260509-553,2026-05-09,Dior Dior Dior for women,Dior,,Ligne A,M. Mbaye,2155,99.45,True,,0,26.4,False,False
+LOT-20260510-540,2026-05-10,Dior Dior Dior for women,Dior,,Ligne A,Mme. Laurent,1027,99.37,True,,0,13.1,True,False
+LOT-20260511-504,2026-05-11,Dior Dior Dior for women,Dior,,Ligne C,M. Mbaye,2027,100.63,True,,0,21.2,True,False
+LOT-20260512-435,2026-05-12,Dior Dior Dior for women,Dior,,Ligne B,M. Martin,1045,98.37,True,,0,20.5,True,True
+LOT-20260513-672,2026-05-13,Dior Dior Dior for women,Dior,,Ligne A,Mme. Chen,2168,99.56,True,,0,14.4,True,False
+LOT-20260514-179,2026-05-14,Dior Dior Dior for women,Dior,,Ligne A,Mme. Chen,1441,100.13,True,,0,15.3,True,False
+LOT-20260515-121,2026-05-15,Dior Dior Dior for women,Dior,,Ligne C,M. Dupont,1465,101.23,True,,0,17.4,True,False
+LOT-20260516-547,2026-05-16,Dior Dior Dior for women,Dior,,Ligne C,M. Mbaye,1016,99.43,True,,0,16.7,True,False
+LOT-20260517-326,2026-05-17,Dior Dior Dior for women,Dior,,Ligne B,M. Mbaye,1482,99.91,True,,0,15.7,True,False
+LOT-20260518-459,2026-05-18,Dior Dior Dior for women,Dior,,Ligne C,Mme. Laurent,2289,99.49,True,,0,19.0,True,False
+LOT-20260519-277,2026-05-19,Dior Dior Dior for women,Dior,,Ligne D,Mme. Chen,2033,100.46,True,,0,16.0,True,False
+LOT-20260520-872,2026-05-20,Dior Dior Dior for women,Dior,,Ligne C,M. Mbaye,1954,99.57,True,,0,18.9,True,False
+LOT-20260521-254,2026-05-21,Dior Dior Dior for women,Dior,,Ligne A,M. Mbaye,1700,98.78,True,,0,12.4,True,False
+LOT-20260522-619,2026-05-22,Dior Dior Dior for women,Dior,,Ligne A,M. Dupont,951,99.38,True,,0,17.1,True,False
+LOT-20260523-729,2026-05-23,Dior Dior Dior for women,Dior,,Ligne A,Mme. Chen,2016,100.21,True,,0,23.9,True,False
+LOT-20260524-929,2026-05-24,Dior Dior Dior for women,Dior,,Ligne A,Mme. Chen,1970,100.51,True,,0,17.4,True,False
+LOT-20260525-205,2026-05-25,Dior Dior Dior for women,Dior,,Ligne B,M. Dupont,2460,99.83,True,,0,14.0,True,False
+LOT-20260526-353,2026-05-26,Dior Dior Dior for women,Dior,,Ligne C,M. Mbaye,2249,99.92,True,,0,16.8,True,False
+LOT-20260527-496,2026-05-27,Dior Dior Dior for women,Dior,,Ligne C,M. Dupont,1637,100.44,True,,0,14.7,True,False
+LOT-20260428-437,2026-04-28,"Dior Me, Dior Me Not for women",Dior,,Ligne B,M. Mbaye,993,100.3,True,,0,24.1,False,False
+LOT-20260429-183,2026-04-29,"Dior Me, Dior Me Not for women",Dior,,Ligne D,Mme. Laurent,1993,100.33,True,,0,19.6,True,False
+LOT-20260430-709,2026-04-30,"Dior Me, Dior Me Not for women",Dior,,Ligne B,M. Martin,2251,100.36,True,,0,16.4,True,False
+LOT-20260501-195,2026-05-01,"Dior Me, Dior Me Not for women",Dior,,Ligne B,M. Mbaye,2123,100.19,True,,0,18.1,True,False
+LOT-20260502-884,2026-05-02,"Dior Me, Dior Me Not for women",Dior,,Ligne A,M. Martin,1795,100.58,True,,0,14.9,True,False
+LOT-20260503-889,2026-05-03,"Dior Me, Dior Me Not for women",Dior,,Ligne B,M. Martin,1905,100.4,True,,0,20.0,True,False
+LOT-20260504-485,2026-05-04,"Dior Me, Dior Me Not for women",Dior,,Ligne B,Mme. Chen,1115,101.49,True,,0,21.8,True,False
+LOT-20260505-144,2026-05-05,"Dior Me, Dior Me Not for women",Dior,,Ligne D,Mme. Laurent,1641,101.94,True,,0,14.9,True,False
+LOT-20260506-646,2026-05-06,"Dior Me, Dior Me Not for women",Dior,,Ligne C,M. Martin,1289,101.01,True,,0,18.7,True,False
+LOT-20260507-551,2026-05-07,"Dior Me, Dior Me Not for women",Dior,,Ligne B,Mme. Laurent,1745,102.03,True,,0,14.8,True,False
+LOT-20260508-920,2026-05-08,"Dior Me, Dior Me Not for women",Dior,,Ligne A,M. Martin,2038,99.08,True,,0,15.6,True,False
+LOT-20260509-971,2026-05-09,"Dior Me, Dior Me Not for women",Dior,,Ligne B,Mme. Chen,1055,98.56,True,,0,15.9,True,False
+LOT-20260510-193,2026-05-10,"Dior Me, Dior Me Not for women",Dior,,Ligne D,M. Martin,1254,99.78,True,,0,18.6,True,False
+LOT-20260511-482,2026-05-11,"Dior Me, Dior Me Not for women",Dior,,Ligne A,M. Mbaye,1282,99.86,True,,0,25.5,False,False
+LOT-20260512-910,2026-05-12,"Dior Me, Dior Me Not for women",Dior,,Ligne B,Mme. Chen,1099,100.55,True,,0,15.7,True,False
+LOT-20260513-559,2026-05-13,"Dior Me, Dior Me Not for women",Dior,,Ligne D,M. Dupont,2060,95.48,True,,0,20.0,True,True
+LOT-20260514-894,2026-05-14,"Dior Me, Dior Me Not for women",Dior,,Ligne D,M. Dupont,1390,98.57,True,,0,25.3,False,False
+LOT-20260515-213,2026-05-15,"Dior Me, Dior Me Not for women",Dior,,Ligne B,M. Mbaye,1823,100.46,True,,0,16.1,True,False
+LOT-20260516-539,2026-05-16,"Dior Me, Dior Me Not for women",Dior,,Ligne A,M. Martin,803,98.37,True,,0,23.4,True,False
+LOT-20260517-469,2026-05-17,"Dior Me, Dior Me Not for women",Dior,,Ligne A,Mme. Chen,938,99.95,True,,0,23.0,True,False
+LOT-20260518-994,2026-05-18,"Dior Me, Dior Me Not for women",Dior,,Ligne C,M. Dupont,1762,95.69,True,,0,15.6,True,True
+LOT-20260519-453,2026-05-19,"Dior Me, Dior Me Not for women",Dior,,Ligne C,Mme. Laurent,1293,100.13,True,,0,18.2,True,False
+LOT-20260520-145,2026-05-20,"Dior Me, Dior Me Not for women",Dior,,Ligne D,Mme. Chen,1521,99.95,True,,0,20.5,True,False
+LOT-20260521-746,2026-05-21,"Dior Me, Dior Me Not for women",Dior,,Ligne C,Mme. Laurent,1173,98.71,True,,0,17.4,True,False
+LOT-20260522-144,2026-05-22,"Dior Me, Dior Me Not for women",Dior,,Ligne D,M. Mbaye,2420,99.64,True,,0,20.1,True,False
+LOT-20260523-137,2026-05-23,"Dior Me, Dior Me Not for women",Dior,,Ligne C,M. Mbaye,2342,100.36,True,,0,13.5,True,False
+LOT-20260524-227,2026-05-24,"Dior Me, Dior Me Not for women",Dior,,Ligne D,M. Mbaye,2437,99.16,True,,0,23.1,True,False
+LOT-20260525-291,2026-05-25,"Dior Me, Dior Me Not for women",Dior,,Ligne A,Mme. Chen,1816,100.13,True,,0,15.0,True,False
+LOT-20260526-180,2026-05-26,"Dior Me, Dior Me Not for women",Dior,,Ligne A,M. Mbaye,1681,101.56,True,,0,18.5,True,False
+LOT-20260527-776,2026-05-27,"Dior Me, Dior Me Not for women",Dior,,Ligne C,Mme. Chen,1405,101.05,True,,0,18.3,True,False
+LOT-20260428-143,2026-04-28,Lily Dior for women,Dior,,Ligne D,M. Mbaye,2288,101.5,False,Dosage hors tolérance,10,25.0,False,False
+LOT-20260429-625,2026-04-29,Lily Dior for women,Dior,,Ligne D,M. Dupont,2440,99.46,True,,0,21.9,True,False
+LOT-20260430-229,2026-04-30,Lily Dior for women,Dior,,Ligne A,M. Martin,937,100.66,True,,0,23.5,True,False
+LOT-20260501-257,2026-05-01,Lily Dior for women,Dior,,Ligne B,M. Martin,2190,99.1,True,,0,20.7,True,False
+LOT-20260502-475,2026-05-02,Lily Dior for women,Dior,,Ligne D,M. Martin,1615,100.63,False,Bouchon défectueux,64,11.0,False,False
+LOT-20260503-220,2026-05-03,Lily Dior for women,Dior,,Ligne D,Mme. Laurent,1336,99.26,True,,0,9.8,True,False
+LOT-20260504-225,2026-05-04,Lily Dior for women,Dior,,Ligne A,M. Mbaye,1077,99.74,True,,0,20.9,True,False
+LOT-20260505-783,2026-05-05,Lily Dior for women,Dior,,Ligne B,Mme. Laurent,1511,101.25,True,,0,18.3,True,False
+LOT-20260506-912,2026-05-06,Lily Dior for women,Dior,,Ligne D,M. Dupont,1540,100.92,True,,0,12.5,True,False
+LOT-20260507-469,2026-05-07,Lily Dior for women,Dior,,Ligne C,Mme. Chen,1934,98.6,False,Dosage hors tolérance,9,17.8,False,False
+LOT-20260508-834,2026-05-08,Lily Dior for women,Dior,,Ligne B,M. Mbaye,2272,100.22,True,,0,17.9,True,False
+LOT-20260509-757,2026-05-09,Lily Dior for women,Dior,,Ligne B,Mme. Laurent,951,98.53,True,,0,17.6,True,False
+LOT-20260510-543,2026-05-10,Lily Dior for women,Dior,,Ligne B,Mme. Laurent,1829,98.51,True,,0,20.7,True,False
+LOT-20260511-430,2026-05-11,Lily Dior for women,Dior,,Ligne A,M. Mbaye,2252,100.74,True,,0,14.2,True,False
+LOT-20260512-301,2026-05-12,Lily Dior for women,Dior,,Ligne A,M. Martin,2100,99.36,True,,0,13.8,True,False
+LOT-20260513-756,2026-05-13,Lily Dior for women,Dior,,Ligne C,M. Martin,1145,100.03,True,,0,21.8,True,False
+LOT-20260514-142,2026-05-14,Lily Dior for women,Dior,,Ligne C,Mme. Laurent,2490,98.79,True,,0,20.0,True,False
+LOT-20260515-885,2026-05-15,Lily Dior for women,Dior,,Ligne C,M. Mbaye,1971,99.71,True,,0,14.8,True,False
+LOT-20260516-594,2026-05-16,Lily Dior for women,Dior,,Ligne A,Mme. Laurent,1301,100.1,True,,0,13.9,True,False
+LOT-20260517-550,2026-05-17,Lily Dior for women,Dior,,Ligne C,M. Mbaye,1651,99.26,True,,0,13.2,True,False
+LOT-20260518-508,2026-05-18,Lily Dior for women,Dior,,Ligne A,M. Mbaye,1067,101.59,True,,0,18.1,True,False
+LOT-20260519-560,2026-05-19,Lily Dior for women,Dior,,Ligne D,Mme. Laurent,1307,98.99,True,,0,18.9,True,False
+LOT-20260520-986,2026-05-20,Lily Dior for women,Dior,,Ligne B,Mme. Chen,1127,100.34,True,,0,17.1,True,False
+LOT-20260521-627,2026-05-21,Lily Dior for women,Dior,,Ligne D,Mme. Laurent,1756,100.3,True,,0,21.0,True,False
+LOT-20260522-320,2026-05-22,Lily Dior for women,Dior,,Ligne D,M. Mbaye,1994,99.13,True,,0,15.7,True,False
+LOT-20260523-649,2026-05-23,Lily Dior for women,Dior,,Ligne D,M. Mbaye,816,99.71,True,,0,8.8,True,False
+LOT-20260524-146,2026-05-24,Lily Dior for women,Dior,,Ligne D,M. Martin,1620,98.85,True,,0,23.5,True,False
+LOT-20260525-561,2026-05-25,Lily Dior for women,Dior,,Ligne B,M. Dupont,2365,101.64,True,,0,17.0,True,False
+LOT-20260526-503,2026-05-26,Lily Dior for women,Dior,,Ligne B,M. Martin,1564,100.3,True,,0,19.2,True,False
+LOT-20260527-621,2026-05-27,Lily Dior for women,Dior,,Ligne D,M. Martin,1622,102.01,True,,0,22.5,True,False
+LOT-20260428-567,2026-04-28,Miss Dior for women,Dior,,Ligne B,Mme. Chen,1105,99.91,True,,0,14.2,True,False
+LOT-20260429-731,2026-04-29,Miss Dior for women,Dior,,Ligne D,M. Martin,2314,98.81,True,,0,18.8,True,False
+LOT-20260430-406,2026-04-30,Miss Dior for women,Dior,,Ligne C,M. Dupont,1772,99.26,True,,0,12.3,True,False
+LOT-20260501-711,2026-05-01,Miss Dior for women,Dior,,Ligne D,Mme. Laurent,1771,99.64,False,Bouchon défectueux,7,13.7,False,False
+LOT-20260502-636,2026-05-02,Miss Dior for women,Dior,,Ligne B,M. Dupont,2088,101.62,True,,0,21.5,True,False
+LOT-20260503-686,2026-05-03,Miss Dior for women,Dior,,Ligne B,Mme. Chen,2234,99.51,True,,0,23.9,True,False
+LOT-20260504-613,2026-05-04,Miss Dior for women,Dior,,Ligne B,M. Martin,2387,100.03,True,,0,14.6,True,False
+LOT-20260505-312,2026-05-05,Miss Dior for women,Dior,,Ligne B,Mme. Chen,1948,101.38,True,,0,20.2,True,False
+LOT-20260506-645,2026-05-06,Miss Dior for women,Dior,,Ligne C,M. Martin,1501,99.35,True,,0,17.2,True,False
+LOT-20260507-595,2026-05-07,Miss Dior for women,Dior,,Ligne C,M. Mbaye,1193,99.08,True,,0,12.5,True,False
+LOT-20260508-821,2026-05-08,Miss Dior for women,Dior,,Ligne C,M. Mbaye,1224,100.73,True,,0,25.6,False,False
+LOT-20260509-224,2026-05-09,Miss Dior for women,Dior,,Ligne A,M. Mbaye,1974,98.76,False,Bouchon défectueux,38,20.3,False,False
+LOT-20260510-831,2026-05-10,Miss Dior for women,Dior,,Ligne B,M. Martin,961,99.42,True,,0,16.1,True,False
+LOT-20260511-377,2026-05-11,Miss Dior for women,Dior,,Ligne B,M. Dupont,1951,99.16,True,,0,14.5,True,False
+LOT-20260512-785,2026-05-12,Miss Dior for women,Dior,,Ligne D,M. Dupont,1887,99.77,True,,0,14.7,True,False
+LOT-20260513-797,2026-05-13,Miss Dior for women,Dior,,Ligne D,Mme. Laurent,2378,100.68,False,Odeur non conforme,61,17.8,False,False
+LOT-20260514-874,2026-05-14,Miss Dior for women,Dior,,Ligne B,M. Martin,1388,99.95,True,,0,14.4,True,False
+LOT-20260515-856,2026-05-15,Miss Dior for women,Dior,,Ligne B,M. Dupont,2280,99.08,True,,0,21.0,True,False
+LOT-20260516-956,2026-05-16,Miss Dior for women,Dior,,Ligne C,M. Dupont,1613,100.09,True,,0,14.1,True,False
+LOT-20260517-109,2026-05-17,Miss Dior for women,Dior,,Ligne D,Mme. Laurent,1411,99.69,False,Odeur non conforme,35,21.0,False,False
+LOT-20260518-971,2026-05-18,Miss Dior for women,Dior,,Ligne D,M. Mbaye,1832,98.36,True,,0,20.2,True,False
+LOT-20260519-835,2026-05-19,Miss Dior for women,Dior,,Ligne B,Mme. Laurent,1181,96.31,True,,0,20.3,True,True
+LOT-20260520-725,2026-05-20,Miss Dior for women,Dior,,Ligne A,Mme. Laurent,2108,99.72,True,,0,10.8,True,False
+LOT-20260521-243,2026-05-21,Miss Dior for women,Dior,,Ligne C,M. Mbaye,1777,98.45,True,,0,18.2,True,False
+LOT-20260522-409,2026-05-22,Miss Dior for women,Dior,,Ligne A,M. Dupont,1992,99.72,True,,0,14.4,True,False
+LOT-20260523-576,2026-05-23,Miss Dior for women,Dior,,Ligne C,M. Dupont,1428,100.7,True,,0,11.4,True,False
+LOT-20260524-754,2026-05-24,Miss Dior for women,Dior,,Ligne D,M. Martin,1404,99.67,True,,0,13.2,True,False
+LOT-20260525-482,2026-05-25,Miss Dior for women,Dior,,Ligne B,Mme. Laurent,1651,99.89,True,,0,18.2,True,False
+LOT-20260526-796,2026-05-26,Miss Dior for women,Dior,,Ligne C,M. Dupont,2345,99.6,True,,0,16.5,True,False
+LOT-20260527-677,2026-05-27,Miss Dior for women,Dior,,Ligne B,Mme. Laurent,1029,100.85,True,,0,15.7,True,False
+LOT-20260428-435,2026-04-28,Dior Addict 2 for women,Dior,,Ligne D,M. Dupont,1865,100.85,True,,0,13.5,True,False
+LOT-20260429-564,2026-04-29,Dior Addict 2 for women,Dior,,Ligne C,M. Dupont,1070,100.38,True,,0,23.8,True,False
+LOT-20260430-505,2026-04-30,Dior Addict 2 for women,Dior,,Ligne C,M. Dupont,1321,98.27,True,,0,14.8,True,False
+LOT-20260501-654,2026-05-01,Dior Addict 2 for women,Dior,,Ligne D,Mme. Laurent,923,100.03,True,,0,17.2,True,False
+LOT-20260502-887,2026-05-02,Dior Addict 2 for women,Dior,,Ligne D,Mme. Chen,1077,100.78,True,,0,15.6,True,False
+LOT-20260503-990,2026-05-03,Dior Addict 2 for women,Dior,,Ligne C,M. Dupont,1573,100.25,True,,0,17.4,True,False
+LOT-20260504-282,2026-05-04,Dior Addict 2 for women,Dior,,Ligne D,M. Martin,1900,100.56,False,Dosage hors tolérance,39,19.0,False,False
+LOT-20260505-534,2026-05-05,Dior Addict 2 for women,Dior,,Ligne B,M. Dupont,1889,100.0,True,,0,16.4,True,False
+LOT-20260506-132,2026-05-06,Dior Addict 2 for women,Dior,,Ligne B,Mme. Laurent,2457,99.72,True,,0,16.3,True,False
+LOT-20260507-168,2026-05-07,Dior Addict 2 for women,Dior,,Ligne B,M. Dupont,1006,100.26,True,,0,16.3,True,False
+LOT-20260508-511,2026-05-08,Dior Addict 2 for women,Dior,,Ligne C,Mme. Laurent,1698,99.95,True,,0,26.3,False,False
+LOT-20260509-935,2026-05-09,Dior Addict 2 for women,Dior,,Ligne B,M. Mbaye,2298,100.77,True,,0,16.7,True,False
+LOT-20260510-997,2026-05-10,Dior Addict 2 for women,Dior,,Ligne B,Mme. Chen,1093,100.98,True,,0,16.4,True,False
+LOT-20260511-669,2026-05-11,Dior Addict 2 for women,Dior,,Ligne C,Mme. Chen,1815,95.23,True,,0,14.0,True,True
+LOT-20260512-518,2026-05-12,Dior Addict 2 for women,Dior,,Ligne B,M. Mbaye,1105,98.19,True,,0,16.6,True,False
+LOT-20260513-978,2026-05-13,Dior Addict 2 for women,Dior,,Ligne D,M. Martin,2249,99.98,True,,0,24.7,False,False
+LOT-20260514-642,2026-05-14,Dior Addict 2 for women,Dior,,Ligne D,M. Mbaye,1074,100.02,True,,0,17.1,True,False
+LOT-20260515-194,2026-05-15,Dior Addict 2 for women,Dior,,Ligne A,M. Dupont,1896,100.35,True,,0,9.2,True,False
+LOT-20260516-292,2026-05-16,Dior Addict 2 for women,Dior,,Ligne C,M. Mbaye,2447,100.41,True,,0,21.1,True,False
+LOT-20260517-115,2026-05-17,Dior Addict 2 for women,Dior,,Ligne D,Mme. Laurent,1233,99.28,True,,0,22.6,True,False
+LOT-20260518-812,2026-05-18,Dior Addict 2 for women,Dior,,Ligne C,Mme. Chen,2037,100.17,True,,0,16.3,True,False
+LOT-20260519-577,2026-05-19,Dior Addict 2 for women,Dior,,Ligne D,M. Dupont,1892,100.31,True,,0,27.1,False,False
+LOT-20260520-922,2026-05-20,Dior Addict 2 for women,Dior,,Ligne D,M. Dupont,2279,100.49,True,,0,19.0,True,False
+LOT-20260521-676,2026-05-21,Dior Addict 2 for women,Dior,,Ligne D,M. Mbaye,1253,99.15,True,,0,14.6,True,False
+LOT-20260522-256,2026-05-22,Dior Addict 2 for women,Dior,,Ligne C,M. Mbaye,1201,100.54,True,,0,14.6,True,False
+LOT-20260523-881,2026-05-23,Dior Addict 2 for women,Dior,,Ligne C,Mme. Laurent,2482,100.28,True,,0,16.1,True,False
+LOT-20260524-243,2026-05-24,Dior Addict 2 for women,Dior,,Ligne A,M. Martin,2275,100.07,True,,0,19.3,True,False
+LOT-20260525-134,2026-05-25,Dior Addict 2 for women,Dior,,Ligne B,M. Dupont,952,101.0,True,,0,16.0,True,False
+LOT-20260526-824,2026-05-26,Dior Addict 2 for women,Dior,,Ligne D,Mme. Chen,1109,97.05,True,,0,14.1,True,True
+LOT-20260527-116,2026-05-27,Dior Addict 2 for women,Dior,,Ligne C,M. Dupont,813,99.56,True,,0,19.5,True,False
+LOT-20260428-614,2026-04-28,Givenchy,Givenchy,Eau de Toilette,Ligne A,M. Martin,2465,100.54,True,,0,14.3,True,False
+LOT-20260429-252,2026-04-29,Givenchy,Givenchy,Eau de Toilette,Ligne D,M. Dupont,1293,100.72,True,,0,23.4,True,False
+LOT-20260430-482,2026-04-30,Givenchy,Givenchy,Eau de Toilette,Ligne A,M. Dupont,1631,100.07,True,,0,25.5,False,False
+LOT-20260501-195,2026-05-01,Givenchy,Givenchy,Eau de Toilette,Ligne B,M. Dupont,1630,99.43,True,,0,13.0,True,False
+LOT-20260502-611,2026-05-02,Givenchy,Givenchy,Eau de Toilette,Ligne A,Mme. Laurent,1688,98.41,True,,0,24.0,False,False
+LOT-20260503-316,2026-05-03,Givenchy,Givenchy,Eau de Toilette,Ligne C,M. Martin,2217,100.5,True,,0,17.8,True,False
+LOT-20260504-677,2026-05-04,Givenchy,Givenchy,Eau de Toilette,Ligne B,Mme. Chen,2147,98.55,True,,0,13.5,True,True
+LOT-20260505-178,2026-05-05,Givenchy,Givenchy,Eau de Toilette,Ligne C,Mme. Chen,1412,101.7,True,,0,18.5,True,False
+LOT-20260506-873,2026-05-06,Givenchy,Givenchy,Eau de Toilette,Ligne C,M. Dupont,2314,100.58,True,,0,20.9,True,False
+LOT-20260507-200,2026-05-07,Givenchy,Givenchy,Eau de Toilette,Ligne D,M. Mbaye,1695,99.96,True,,0,18.9,True,False
+LOT-20260508-130,2026-05-08,Givenchy,Givenchy,Eau de Toilette,Ligne D,Mme. Chen,2098,99.86,True,,0,19.9,True,False
+LOT-20260509-290,2026-05-09,Givenchy,Givenchy,Eau de Toilette,Ligne B,M. Dupont,2192,101.39,True,,0,23.4,True,False
+LOT-20260510-184,2026-05-10,Givenchy,Givenchy,Eau de Toilette,Ligne C,M. Mbaye,1348,101.49,True,,0,16.0,True,False
+LOT-20260511-209,2026-05-11,Givenchy,Givenchy,Eau de Toilette,Ligne B,M. Dupont,987,95.98,True,,0,17.5,True,True
+LOT-20260512-291,2026-05-12,Givenchy,Givenchy,Eau de Toilette,Ligne C,M. Martin,1682,100.1,True,,0,22.4,True,False
+LOT-20260513-195,2026-05-13,Givenchy,Givenchy,Eau de Toilette,Ligne D,M. Dupont,2022,98.47,True,,0,24.1,False,False
+LOT-20260514-842,2026-05-14,Givenchy,Givenchy,Eau de Toilette,Ligne D,Mme. Laurent,1945,100.35,True,,0,16.3,True,False
+LOT-20260515-242,2026-05-15,Givenchy,Givenchy,Eau de Toilette,Ligne D,M. Mbaye,1350,99.18,True,,0,11.4,True,False
+LOT-20260516-595,2026-05-16,Givenchy,Givenchy,Eau de Toilette,Ligne B,Mme. Chen,2402,100.41,True,,0,18.3,True,False
+LOT-20260517-209,2026-05-17,Givenchy,Givenchy,Eau de Toilette,Ligne C,Mme. Chen,1077,99.42,True,,0,12.8,True,False
+LOT-20260518-442,2026-05-18,Givenchy,Givenchy,Eau de Toilette,Ligne D,M. Mbaye,1681,100.09,False,Étiquetage incorrect,26,24.7,False,False
+LOT-20260519-281,2026-05-19,Givenchy,Givenchy,Eau de Toilette,Ligne B,M. Mbaye,1615,99.58,True,,0,12.0,True,False
+LOT-20260520-485,2026-05-20,Givenchy,Givenchy,Eau de Toilette,Ligne B,M. Martin,1374,99.7,True,,0,16.9,True,False
+LOT-20260521-127,2026-05-21,Givenchy,Givenchy,Eau de Toilette,Ligne A,Mme. Chen,2289,98.05,True,,0,17.8,True,False
+LOT-20260522-789,2026-05-22,Givenchy,Givenchy,Eau de Toilette,Ligne D,Mme. Chen,1822,99.62,True,,0,20.8,True,False
+LOT-20260523-175,2026-05-23,Givenchy,Givenchy,Eau de Toilette,Ligne D,M. Martin,1719,101.46,True,,0,22.5,True,False
+LOT-20260524-137,2026-05-24,Givenchy,Givenchy,Eau de Toilette,Ligne A,M. Dupont,2419,99.99,True,,0,13.6,True,False
+LOT-20260525-887,2026-05-25,Givenchy,Givenchy,Eau de Toilette,Ligne D,M. Mbaye,1308,101.91,True,,0,18.2,True,False
+LOT-20260526-915,2026-05-26,Givenchy,Givenchy,Eau de Toilette,Ligne B,Mme. Chen,1681,99.61,True,,0,17.9,True,False
+LOT-20260527-483,2026-05-27,Givenchy,Givenchy,Eau de Toilette,Ligne A,Mme. Chen,1601,100.34,True,,0,17.4,True,False
+LOT-20260428-207,2026-04-28,Only Givenchy for women,Givenchy,,Ligne B,M. Mbaye,1405,100.0,True,,0,15.8,True,False
+LOT-20260429-419,2026-04-29,Only Givenchy for women,Givenchy,,Ligne D,Mme. Chen,1502,99.68,True,,0,15.8,True,False
+LOT-20260430-426,2026-04-30,Only Givenchy for women,Givenchy,,Ligne A,Mme. Laurent,937,99.74,True,,0,18.4,True,False
+LOT-20260501-858,2026-05-01,Only Givenchy for women,Givenchy,,Ligne D,Mme. Laurent,1299,99.85,True,,0,24.0,False,False
+LOT-20260502-916,2026-05-02,Only Givenchy for women,Givenchy,,Ligne B,Mme. Chen,1629,97.57,True,,0,22.4,True,False
+LOT-20260503-706,2026-05-03,Only Givenchy for women,Givenchy,,Ligne A,M. Martin,1679,101.2,True,,0,9.7,True,False
+LOT-20260504-204,2026-05-04,Only Givenchy for women,Givenchy,,Ligne C,Mme. Chen,2437,99.41,True,,0,16.5,True,False
+LOT-20260505-640,2026-05-05,Only Givenchy for women,Givenchy,,Ligne C,Mme. Chen,2108,98.76,True,,0,14.9,True,False
+LOT-20260506-732,2026-05-06,Only Givenchy for women,Givenchy,,Ligne A,Mme. Laurent,1153,99.32,True,,0,25.0,False,False
+LOT-20260507-420,2026-05-07,Only Givenchy for women,Givenchy,,Ligne D,Mme. Chen,1041,100.37,True,,0,23.1,True,False
+LOT-20260508-710,2026-05-08,Only Givenchy for women,Givenchy,,Ligne B,M. Martin,1082,100.5,True,,0,13.5,True,False
+LOT-20260509-270,2026-05-09,Only Givenchy for women,Givenchy,,Ligne C,M. Dupont,1802,99.27,True,,0,20.0,True,False
+LOT-20260510-596,2026-05-10,Only Givenchy for women,Givenchy,,Ligne D,Mme. Chen,1079,98.91,True,,0,20.9,True,False
+LOT-20260511-525,2026-05-11,Only Givenchy for women,Givenchy,,Ligne B,M. Mbaye,2254,99.8,True,,0,16.5,True,False
+LOT-20260512-133,2026-05-12,Only Givenchy for women,Givenchy,,Ligne D,M. Martin,1362,100.36,True,,0,19.8,True,False
+LOT-20260513-623,2026-05-13,Only Givenchy for women,Givenchy,,Ligne A,Mme. Chen,1031,99.48,True,,0,22.6,True,False
+LOT-20260514-659,2026-05-14,Only Givenchy for women,Givenchy,,Ligne C,M. Dupont,1247,98.74,True,,0,20.5,True,False
+LOT-20260515-560,2026-05-15,Only Givenchy for women,Givenchy,,Ligne B,Mme. Laurent,1338,100.79,True,,0,16.8,True,False
+LOT-20260516-930,2026-05-16,Only Givenchy for women,Givenchy,,Ligne B,M. Martin,2310,100.11,True,,0,13.0,True,False
+LOT-20260517-242,2026-05-17,Only Givenchy for women,Givenchy,,Ligne C,M. Martin,2407,100.45,True,,0,17.3,True,False
+LOT-20260518-651,2026-05-18,Only Givenchy for women,Givenchy,,Ligne A,Mme. Laurent,1144,99.79,True,,0,22.2,True,False
+LOT-20260519-868,2026-05-19,Only Givenchy for women,Givenchy,,Ligne B,Mme. Laurent,2409,99.0,True,,0,12.4,True,False
+LOT-20260520-249,2026-05-20,Only Givenchy for women,Givenchy,,Ligne B,M. Martin,2256,98.5,True,,0,20.4,True,False
+LOT-20260521-747,2026-05-21,Only Givenchy for women,Givenchy,,Ligne A,Mme. Chen,1350,98.85,True,,0,25.0,False,False
+LOT-20260522-627,2026-05-22,Only Givenchy for women,Givenchy,,Ligne C,M. Martin,2335,98.77,True,,0,24.8,False,False
+LOT-20260523-102,2026-05-23,Only Givenchy for women,Givenchy,,Ligne C,M. Dupont,2385,99.76,True,,0,17.6,True,False
+LOT-20260524-914,2026-05-24,Only Givenchy for women,Givenchy,,Ligne C,M. Mbaye,1894,100.03,True,,0,19.6,True,False
+LOT-20260525-445,2026-05-25,Only Givenchy for women,Givenchy,,Ligne A,M. Dupont,1920,100.04,True,,0,22.4,True,False
+LOT-20260526-201,2026-05-26,Only Givenchy for women,Givenchy,,Ligne D,Mme. Chen,2082,100.05,True,,0,18.6,True,False
+LOT-20260527-100,2026-05-27,Only Givenchy for women,Givenchy,,Ligne B,M. Mbaye,1676,99.9,True,,0,17.8,True,False
+LOT-20260428-195,2026-04-28,Be Givenchy for women,Givenchy,,Ligne A,Mme. Chen,2140,99.83,True,,0,11.2,True,False
+LOT-20260429-740,2026-04-29,Be Givenchy for women,Givenchy,,Ligne A,M. Dupont,1425,99.18,True,,0,21.0,True,False
+LOT-20260430-318,2026-04-30,Be Givenchy for women,Givenchy,,Ligne A,M. Mbaye,1776,100.23,True,,0,17.3,True,False
+LOT-20260501-936,2026-05-01,Be Givenchy for women,Givenchy,,Ligne D,M. Dupont,1046,99.94,True,,0,19.4,True,False
+LOT-20260502-848,2026-05-02,Be Givenchy for women,Givenchy,,Ligne B,Mme. Laurent,2450,99.38,True,,0,14.9,True,False
+LOT-20260503-170,2026-05-03,Be Givenchy for women,Givenchy,,Ligne B,Mme. Laurent,1886,100.27,True,,0,14.1,True,False
+LOT-20260504-521,2026-05-04,Be Givenchy for women,Givenchy,,Ligne A,M. Martin,2061,100.69,True,,0,11.2,True,False
+LOT-20260505-847,2026-05-05,Be Givenchy for women,Givenchy,,Ligne A,Mme. Laurent,1586,100.75,True,,0,19.9,True,False
+LOT-20260506-666,2026-05-06,Be Givenchy for women,Givenchy,,Ligne C,Mme. Laurent,2030,100.31,True,,0,21.9,True,False
+LOT-20260507-630,2026-05-07,Be Givenchy for women,Givenchy,,Ligne B,Mme. Chen,2042,101.58,True,,0,22.1,True,False
+LOT-20260508-495,2026-05-08,Be Givenchy for women,Givenchy,,Ligne A,M. Mbaye,1030,98.67,True,,0,12.9,True,False
+LOT-20260509-424,2026-05-09,Be Givenchy for women,Givenchy,,Ligne B,Mme. Chen,1070,99.84,True,,0,18.1,True,False
+LOT-20260510-888,2026-05-10,Be Givenchy for women,Givenchy,,Ligne A,Mme. Chen,949,96.58,True,,0,15.1,True,True
+LOT-20260511-618,2026-05-11,Be Givenchy for women,Givenchy,,Ligne A,M. Martin,1386,100.15,True,,0,15.0,True,False
+LOT-20260512-650,2026-05-12,Be Givenchy for women,Givenchy,,Ligne B,M. Martin,2061,99.09,True,,0,12.4,True,False
+LOT-20260513-434,2026-05-13,Be Givenchy for women,Givenchy,,Ligne C,Mme. Chen,1600,99.52,True,,0,12.6,True,False
+LOT-20260514-847,2026-05-14,Be Givenchy for women,Givenchy,,Ligne A,M. Mbaye,1288,98.81,True,,0,22.2,True,False
+LOT-20260515-782,2026-05-15,Be Givenchy for women,Givenchy,,Ligne A,Mme. Laurent,2318,98.92,True,,0,28.5,False,False
+LOT-20260516-608,2026-05-16,Be Givenchy for women,Givenchy,,Ligne B,M. Mbaye,1510,100.68,True,,0,18.7,True,False
+LOT-20260517-850,2026-05-17,Be Givenchy for women,Givenchy,,Ligne A,M. Mbaye,1041,98.84,True,,0,20.8,True,False
+LOT-20260518-829,2026-05-18,Be Givenchy for women,Givenchy,,Ligne B,M. Mbaye,1980,99.54,True,,0,18.5,True,False
+LOT-20260519-261,2026-05-19,Be Givenchy for women,Givenchy,,Ligne A,M. Dupont,1322,102.44,True,,0,17.6,True,False
+LOT-20260520-979,2026-05-20,Be Givenchy for women,Givenchy,,Ligne A,M. Martin,825,100.89,True,,0,15.2,True,False
+LOT-20260521-922,2026-05-21,Be Givenchy for women,Givenchy,,Ligne C,M. Mbaye,2262,99.89,True,,0,25.1,False,False
+LOT-20260522-945,2026-05-22,Be Givenchy for women,Givenchy,,Ligne B,M. Martin,959,99.12,True,,0,25.2,False,False
+LOT-20260523-147,2026-05-23,Be Givenchy for women,Givenchy,,Ligne C,M. Dupont,1621,100.53,True,,0,15.8,True,False
+LOT-20260524-666,2026-05-24,Be Givenchy for women,Givenchy,,Ligne B,Mme. Chen,1735,97.01,True,,0,21.9,True,True
+LOT-20260525-477,2026-05-25,Be Givenchy for women,Givenchy,,Ligne B,Mme. Laurent,2011,101.0,True,,0,11.7,True,False
+LOT-20260526-106,2026-05-26,Be Givenchy for women,Givenchy,,Ligne A,M. Mbaye,1639,96.77,True,,0,17.0,True,True
+LOT-20260527-101,2026-05-27,Be Givenchy for women,Givenchy,,Ligne B,Mme. Chen,2354,100.29,True,,0,20.5,True,False
+LOT-20260428-603,2026-04-28,My Givenchy for women,Givenchy,,Ligne B,M. Martin,922,99.78,True,,0,12.7,True,False
+LOT-20260429-522,2026-04-29,My Givenchy for women,Givenchy,,Ligne B,Mme. Chen,2235,100.26,True,,0,20.4,True,False
+LOT-20260430-176,2026-04-30,My Givenchy for women,Givenchy,,Ligne C,M. Mbaye,2012,100.38,True,,0,22.3,True,False
+LOT-20260501-920,2026-05-01,My Givenchy for women,Givenchy,,Ligne A,Mme. Laurent,1604,100.9,True,,0,19.8,True,False
+LOT-20260502-239,2026-05-02,My Givenchy for women,Givenchy,,Ligne C,Mme. Chen,2397,99.55,True,,0,11.4,True,False
+LOT-20260503-223,2026-05-03,My Givenchy for women,Givenchy,,Ligne A,M. Dupont,1897,100.61,True,,0,18.8,True,False
+LOT-20260504-261,2026-05-04,My Givenchy for women,Givenchy,,Ligne C,Mme. Laurent,2453,100.54,True,,0,12.9,True,False
+LOT-20260505-193,2026-05-05,My Givenchy for women,Givenchy,,Ligne C,Mme. Laurent,2256,98.99,True,,0,22.2,True,False
+LOT-20260506-131,2026-05-06,My Givenchy for women,Givenchy,,Ligne A,Mme. Laurent,1628,100.02,True,,0,20.7,True,False
+LOT-20260507-224,2026-05-07,My Givenchy for women,Givenchy,,Ligne D,M. Mbaye,824,100.3,True,,0,18.1,True,False
+LOT-20260508-802,2026-05-08,My Givenchy for women,Givenchy,,Ligne A,M. Dupont,2090,100.33,True,,0,15.9,True,False
+LOT-20260509-166,2026-05-09,My Givenchy for women,Givenchy,,Ligne C,M. Dupont,1204,100.02,True,,0,16.2,True,False
+LOT-20260510-143,2026-05-10,My Givenchy for women,Givenchy,,Ligne D,M. Dupont,1744,100.08,True,,0,16.8,True,False
+LOT-20260511-491,2026-05-11,My Givenchy for women,Givenchy,,Ligne D,Mme. Laurent,2199,100.03,True,,0,16.1,True,False
+LOT-20260512-135,2026-05-12,My Givenchy for women,Givenchy,,Ligne D,M. Dupont,2057,100.75,True,,0,14.4,True,False
+LOT-20260513-189,2026-05-13,My Givenchy for women,Givenchy,,Ligne B,M. Martin,1372,99.77,True,,0,16.2,True,False
+LOT-20260514-913,2026-05-14,My Givenchy for women,Givenchy,,Ligne D,M. Mbaye,839,101.44,True,,0,18.8,True,False
+LOT-20260515-679,2026-05-15,My Givenchy for women,Givenchy,,Ligne A,M. Mbaye,1828,100.6,True,,0,12.1,True,False
+LOT-20260516-159,2026-05-16,My Givenchy for women,Givenchy,,Ligne B,M. Dupont,2456,100.24,True,,0,21.6,True,False
+LOT-20260517-353,2026-05-17,My Givenchy for women,Givenchy,,Ligne B,M. Martin,2145,100.1,True,,0,22.3,True,False
+LOT-20260518-966,2026-05-18,My Givenchy for women,Givenchy,,Ligne C,M. Mbaye,2433,100.02,False,Bouchon défectueux,76,23.6,False,False
+LOT-20260519-705,2026-05-19,My Givenchy for women,Givenchy,,Ligne B,Mme. Chen,857,101.69,True,,0,16.5,True,False
+LOT-20260520-655,2026-05-20,My Givenchy for women,Givenchy,,Ligne A,M. Martin,1432,99.18,True,,0,23.8,True,False
+LOT-20260521-589,2026-05-21,My Givenchy for women,Givenchy,,Ligne B,M. Mbaye,801,101.38,True,,0,15.9,True,False
+LOT-20260522-160,2026-05-22,My Givenchy for women,Givenchy,,Ligne C,M. Dupont,844,99.87,True,,0,16.9,True,False
+LOT-20260523-482,2026-05-23,My Givenchy for women,Givenchy,,Ligne B,Mme. Laurent,2242,98.82,True,,0,14.3,True,False
+LOT-20260524-849,2026-05-24,My Givenchy for women,Givenchy,,Ligne C,Mme. Laurent,1694,99.66,True,,0,14.9,True,False
+LOT-20260525-781,2026-05-25,My Givenchy for women,Givenchy,,Ligne B,M. Dupont,2006,99.85,True,,0,18.9,True,False
+LOT-20260526-818,2026-05-26,My Givenchy for women,Givenchy,,Ligne B,M. Martin,1973,101.73,False,Couleur non conforme,41,14.0,False,False
+LOT-20260527-206,2026-05-27,My Givenchy for women,Givenchy,,Ligne B,M. Dupont,1816,101.03,True,,0,17.1,True,False
+LOT-20260428-941,2026-04-28,Absolutely Givenchy for women,Givenchy,,Ligne B,Mme. Laurent,2251,100.19,True,,0,20.7,True,False
+LOT-20260429-809,2026-04-29,Absolutely Givenchy for women,Givenchy,,Ligne D,Mme. Chen,938,99.39,True,,0,19.5,True,False
+LOT-20260430-270,2026-04-30,Absolutely Givenchy for women,Givenchy,,Ligne D,M. Martin,1647,100.01,True,,0,20.0,True,False
+LOT-20260501-766,2026-05-01,Absolutely Givenchy for women,Givenchy,,Ligne C,M. Dupont,2352,99.89,True,,0,27.8,False,False
+LOT-20260502-426,2026-05-02,Absolutely Givenchy for women,Givenchy,,Ligne A,M. Martin,1334,99.06,True,,0,15.9,True,False
+LOT-20260503-195,2026-05-03,Absolutely Givenchy for women,Givenchy,,Ligne B,M. Martin,1492,99.62,True,,0,15.8,True,False
+LOT-20260504-544,2026-05-04,Absolutely Givenchy for women,Givenchy,,Ligne C,M. Mbaye,1121,99.32,False,Couleur non conforme,35,22.8,False,False
+LOT-20260505-404,2026-05-05,Absolutely Givenchy for women,Givenchy,,Ligne A,M. Mbaye,1286,101.03,True,,0,15.7,True,False
+LOT-20260506-103,2026-05-06,Absolutely Givenchy for women,Givenchy,,Ligne A,M. Dupont,1675,99.66,True,,0,19.9,True,False
+LOT-20260507-311,2026-05-07,Absolutely Givenchy for women,Givenchy,,Ligne D,Mme. Chen,1149,100.04,True,,0,20.5,True,False
+LOT-20260508-600,2026-05-08,Absolutely Givenchy for women,Givenchy,,Ligne D,M. Mbaye,2153,100.3,True,,0,11.9,True,False
+LOT-20260509-291,2026-05-09,Absolutely Givenchy for women,Givenchy,,Ligne A,Mme. Laurent,1712,98.34,True,,0,25.2,False,True
+LOT-20260510-870,2026-05-10,Absolutely Givenchy for women,Givenchy,,Ligne B,M. Martin,2226,99.1,True,,0,16.4,True,False
+LOT-20260511-162,2026-05-11,Absolutely Givenchy for women,Givenchy,,Ligne D,M. Martin,1592,100.15,True,,0,19.3,True,False
+LOT-20260512-341,2026-05-12,Absolutely Givenchy for women,Givenchy,,Ligne B,M. Dupont,1775,100.42,True,,0,26.0,False,False
+LOT-20260513-875,2026-05-13,Absolutely Givenchy for women,Givenchy,,Ligne B,M. Dupont,1719,100.34,True,,0,14.8,True,False
+LOT-20260514-533,2026-05-14,Absolutely Givenchy for women,Givenchy,,Ligne C,M. Dupont,960,98.83,False,Couleur non conforme,17,15.1,False,False
+LOT-20260515-189,2026-05-15,Absolutely Givenchy for women,Givenchy,,Ligne A,M. Martin,1594,100.03,True,,0,25.2,False,False
+LOT-20260516-701,2026-05-16,Absolutely Givenchy for women,Givenchy,,Ligne A,M. Dupont,1870,99.2,True,,0,18.9,True,False
+LOT-20260517-676,2026-05-17,Absolutely Givenchy for women,Givenchy,,Ligne D,M. Mbaye,2396,99.77,True,,0,22.8,True,False
+LOT-20260518-492,2026-05-18,Absolutely Givenchy for women,Givenchy,,Ligne B,M. Martin,2141,102.13,True,,0,15.9,True,False
+LOT-20260519-723,2026-05-19,Absolutely Givenchy for women,Givenchy,,Ligne B,M. Dupont,2194,99.15,True,,0,22.2,True,False
+LOT-20260520-863,2026-05-20,Absolutely Givenchy for women,Givenchy,,Ligne C,M. Mbaye,1773,100.94,True,,0,25.4,False,False
+LOT-20260521-387,2026-05-21,Absolutely Givenchy for women,Givenchy,,Ligne C,M. Mbaye,1806,100.65,False,Étiquetage incorrect,57,16.6,False,False
+LOT-20260522-846,2026-05-22,Absolutely Givenchy for women,Givenchy,,Ligne D,Mme. Chen,1653,100.06,True,,0,22.4,True,False
+LOT-20260523-877,2026-05-23,Absolutely Givenchy for women,Givenchy,,Ligne C,M. Martin,1857,100.98,True,,0,20.0,True,False
+LOT-20260524-513,2026-05-24,Absolutely Givenchy for women,Givenchy,,Ligne B,M. Dupont,1077,100.88,True,,0,22.7,True,False
+LOT-20260525-355,2026-05-25,Absolutely Givenchy for women,Givenchy,,Ligne D,M. Martin,867,101.52,True,,0,20.6,True,False
+LOT-20260526-506,2026-05-26,Absolutely Givenchy for women,Givenchy,,Ligne D,Mme. Laurent,2101,100.05,True,,0,18.6,True,False
+LOT-20260527-991,2026-05-27,Absolutely Givenchy for women,Givenchy,,Ligne A,M. Mbaye,1771,100.81,True,,0,14.7,True,False
+LOT-20260428-128,2026-04-28,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,Mme. Laurent,1591,98.43,True,,0,16.4,True,True
+LOT-20260429-793,2026-04-29,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,Mme. Chen,1223,99.93,True,,0,23.1,True,False
+LOT-20260430-235,2026-04-30,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,M. Mbaye,2125,100.45,True,,0,18.2,True,False
+LOT-20260501-533,2026-05-01,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne D,M. Martin,1571,98.87,True,,0,21.0,True,False
+LOT-20260502-204,2026-05-02,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,M. Mbaye,815,100.68,True,,0,26.7,False,False
+LOT-20260503-800,2026-05-03,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,M. Mbaye,1021,99.59,True,,0,18.9,True,False
+LOT-20260504-771,2026-05-04,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,M. Dupont,2256,100.35,True,,0,24.3,False,False
+LOT-20260505-924,2026-05-05,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,Mme. Chen,2443,99.83,True,,0,19.1,True,False
+LOT-20260506-402,2026-05-06,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,M. Mbaye,1331,100.39,True,,0,18.7,True,False
+LOT-20260507-843,2026-05-07,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,M. Martin,2260,99.68,True,,0,18.8,True,False
+LOT-20260508-407,2026-05-08,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,M. Mbaye,1148,101.24,True,,0,13.9,True,False
+LOT-20260509-842,2026-05-09,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,Mme. Laurent,2455,100.52,True,,0,15.2,True,False
+LOT-20260510-463,2026-05-10,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,M. Martin,1257,100.76,True,,0,11.9,True,False
+LOT-20260511-401,2026-05-11,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,Mme. Chen,1749,99.52,True,,0,19.5,True,False
+LOT-20260512-299,2026-05-12,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,Mme. Laurent,1824,101.43,True,,0,17.7,True,False
+LOT-20260513-305,2026-05-13,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,Mme. Laurent,1501,99.63,True,,0,25.5,False,False
+LOT-20260514-897,2026-05-14,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,Mme. Chen,965,98.97,True,,0,9.2,True,False
+LOT-20260515-380,2026-05-15,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,Mme. Laurent,1228,100.02,True,,0,16.0,True,False
+LOT-20260516-729,2026-05-16,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,M. Martin,1688,99.09,True,,0,20.8,True,False
+LOT-20260517-304,2026-05-17,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,M. Dupont,2296,99.71,True,,0,15.7,True,False
+LOT-20260518-792,2026-05-18,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,M. Dupont,808,98.72,True,,0,21.5,True,False
+LOT-20260519-492,2026-05-19,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,Mme. Chen,1830,100.19,True,,0,17.6,True,False
+LOT-20260520-845,2026-05-20,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,Mme. Chen,1865,101.32,True,,0,13.7,True,False
+LOT-20260521-467,2026-05-21,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,Mme. Laurent,2336,99.23,True,,0,15.2,True,False
+LOT-20260522-844,2026-05-22,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,Mme. Chen,1068,99.49,True,,0,19.0,True,False
+LOT-20260523-997,2026-05-23,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,M. Dupont,2111,99.84,True,,0,19.4,True,False
+LOT-20260524-149,2026-05-24,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,Mme. Laurent,2212,98.94,True,,0,23.8,True,False
+LOT-20260525-811,2026-05-25,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne C,M. Martin,2204,99.74,True,,0,22.5,True,False
+LOT-20260526-720,2026-05-26,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne A,M. Mbaye,2235,100.6,True,,0,19.8,True,False
+LOT-20260527-216,2026-05-27,Guerlain Paris Lhomme Ideal Edt,Guerlain,Eau de Toilette,Ligne B,M. Mbaye,2407,100.15,True,,0,19.8,True,False
+LOT-20260428-820,2026-04-28,Guerlain,Guerlain,,Ligne D,M. Mbaye,1639,100.05,True,,0,23.3,True,False
+LOT-20260429-340,2026-04-29,Guerlain,Guerlain,,Ligne D,Mme. Laurent,805,96.38,True,,0,20.8,True,True
+LOT-20260430-192,2026-04-30,Guerlain,Guerlain,,Ligne B,Mme. Chen,2396,100.15,True,,0,23.8,True,False
+LOT-20260501-403,2026-05-01,Guerlain,Guerlain,,Ligne C,M. Mbaye,1340,99.06,True,,0,25.2,False,False
+LOT-20260502-920,2026-05-02,Guerlain,Guerlain,,Ligne A,M. Dupont,2186,100.21,True,,0,12.3,True,False
+LOT-20260503-972,2026-05-03,Guerlain,Guerlain,,Ligne C,M. Dupont,1083,99.77,True,,0,15.3,True,False
+LOT-20260504-481,2026-05-04,Guerlain,Guerlain,,Ligne D,Mme. Chen,2469,100.29,True,,0,15.4,True,False
+LOT-20260505-919,2026-05-05,Guerlain,Guerlain,,Ligne A,Mme. Laurent,1663,99.94,True,,0,10.4,True,False
+LOT-20260506-206,2026-05-06,Guerlain,Guerlain,,Ligne D,M. Mbaye,1652,99.62,True,,0,8.3,True,False
+LOT-20260507-726,2026-05-07,Guerlain,Guerlain,,Ligne D,Mme. Chen,859,99.11,True,,0,21.0,True,False
+LOT-20260508-215,2026-05-08,Guerlain,Guerlain,,Ligne B,M. Mbaye,1642,100.19,True,,0,19.7,True,False
+LOT-20260509-631,2026-05-09,Guerlain,Guerlain,,Ligne D,M. Mbaye,1871,99.34,True,,0,17.8,True,False
+LOT-20260510-779,2026-05-10,Guerlain,Guerlain,,Ligne A,M. Dupont,2185,99.65,True,,0,13.4,True,False
+LOT-20260511-758,2026-05-11,Guerlain,Guerlain,,Ligne D,M. Mbaye,1121,101.17,True,,0,21.5,True,False
+LOT-20260512-346,2026-05-12,Guerlain,Guerlain,,Ligne D,Mme. Laurent,1477,99.37,True,,0,18.1,True,False
+LOT-20260513-180,2026-05-13,Guerlain,Guerlain,,Ligne C,M. Dupont,1740,100.24,True,,0,9.8,True,False
+LOT-20260514-609,2026-05-14,Guerlain,Guerlain,,Ligne A,M. Dupont,2326,99.4,True,,0,15.3,True,False
+LOT-20260515-910,2026-05-15,Guerlain,Guerlain,,Ligne D,M. Mbaye,2037,99.34,True,,0,16.9,True,False
+LOT-20260516-472,2026-05-16,Guerlain,Guerlain,,Ligne D,M. Mbaye,2490,101.16,True,,0,20.6,True,False
+LOT-20260517-833,2026-05-17,Guerlain,Guerlain,,Ligne C,M. Martin,1726,99.8,True,,0,20.3,True,False
+LOT-20260518-634,2026-05-18,Guerlain,Guerlain,,Ligne D,M. Dupont,1565,100.67,True,,0,21.7,True,False
+LOT-20260519-360,2026-05-19,Guerlain,Guerlain,,Ligne B,M. Mbaye,2051,99.67,True,,0,15.4,True,False
+LOT-20260520-210,2026-05-20,Guerlain,Guerlain,,Ligne D,Mme. Chen,2350,100.99,True,,0,19.6,True,False
+LOT-20260521-774,2026-05-21,Guerlain,Guerlain,,Ligne A,M. Martin,2006,100.35,True,,0,20.5,True,False
+LOT-20260522-543,2026-05-22,Guerlain,Guerlain,,Ligne B,Mme. Laurent,1998,100.85,True,,0,15.9,True,False
+LOT-20260523-206,2026-05-23,Guerlain,Guerlain,,Ligne D,M. Martin,1593,101.16,True,,0,18.8,True,False
+LOT-20260524-809,2026-05-24,Guerlain,Guerlain,,Ligne B,Mme. Laurent,2361,101.56,True,,0,15.2,True,False
+LOT-20260525-522,2026-05-25,Guerlain,Guerlain,,Ligne C,M. Martin,2033,101.64,True,,0,18.8,True,False
+LOT-20260526-747,2026-05-26,Guerlain,Guerlain,,Ligne B,Mme. Laurent,1245,99.6,True,,0,16.1,True,False
+LOT-20260527-615,2026-05-27,Guerlain,Guerlain,,Ligne D,M. Martin,1911,99.57,True,,0,19.7,True,False
+LOT-20260428-684,2026-04-28,Petit Guerlain unisex,Guerlain,,Ligne D,M. Dupont,2166,100.59,True,,0,15.7,True,False
+LOT-20260429-635,2026-04-29,Petit Guerlain unisex,Guerlain,,Ligne B,M. Mbaye,1018,96.34,True,,0,26.6,False,True
+LOT-20260430-799,2026-04-30,Petit Guerlain unisex,Guerlain,,Ligne A,M. Mbaye,1313,100.94,True,,0,19.7,True,False
+LOT-20260501-933,2026-05-01,Petit Guerlain unisex,Guerlain,,Ligne D,Mme. Laurent,1726,100.4,True,,0,18.5,True,False
+LOT-20260502-623,2026-05-02,Petit Guerlain unisex,Guerlain,,Ligne D,Mme. Chen,2406,100.69,True,,0,13.9,True,False
+LOT-20260503-526,2026-05-03,Petit Guerlain unisex,Guerlain,,Ligne C,Mme. Laurent,2414,99.61,True,,0,11.3,True,False
+LOT-20260504-735,2026-05-04,Petit Guerlain unisex,Guerlain,,Ligne C,M. Martin,2399,100.26,True,,0,20.6,True,False
+LOT-20260505-659,2026-05-05,Petit Guerlain unisex,Guerlain,,Ligne B,M. Dupont,2312,99.89,True,,0,24.3,False,False
+LOT-20260506-291,2026-05-06,Petit Guerlain unisex,Guerlain,,Ligne C,Mme. Laurent,1155,98.64,True,,0,12.1,True,False
+LOT-20260507-264,2026-05-07,Petit Guerlain unisex,Guerlain,,Ligne A,Mme. Laurent,1996,99.69,True,,0,22.2,True,False
+LOT-20260508-430,2026-05-08,Petit Guerlain unisex,Guerlain,,Ligne D,M. Martin,2022,101.78,True,,0,16.2,True,False
+LOT-20260509-663,2026-05-09,Petit Guerlain unisex,Guerlain,,Ligne A,M. Martin,1533,101.07,True,,0,17.8,True,False
+LOT-20260510-263,2026-05-10,Petit Guerlain unisex,Guerlain,,Ligne C,M. Mbaye,1651,99.77,True,,0,21.5,True,False
+LOT-20260511-469,2026-05-11,Petit Guerlain unisex,Guerlain,,Ligne A,M. Dupont,1401,100.77,True,,0,11.7,True,False
+LOT-20260512-784,2026-05-12,Petit Guerlain unisex,Guerlain,,Ligne A,M. Mbaye,1508,101.59,True,,0,23.5,True,False
+LOT-20260513-490,2026-05-13,Petit Guerlain unisex,Guerlain,,Ligne C,M. Martin,2430,99.39,True,,0,19.6,True,False
+LOT-20260514-922,2026-05-14,Petit Guerlain unisex,Guerlain,,Ligne A,M. Dupont,1841,99.94,True,,0,19.0,True,False
+LOT-20260515-271,2026-05-15,Petit Guerlain unisex,Guerlain,,Ligne B,Mme. Chen,2383,99.07,True,,0,15.3,True,False
+LOT-20260516-955,2026-05-16,Petit Guerlain unisex,Guerlain,,Ligne D,M. Dupont,1012,100.31,True,,0,22.7,True,False
+LOT-20260517-864,2026-05-17,Petit Guerlain unisex,Guerlain,,Ligne A,Mme. Laurent,2205,100.39,True,,0,16.5,True,False
+LOT-20260518-913,2026-05-18,Petit Guerlain unisex,Guerlain,,Ligne D,Mme. Chen,1315,100.69,True,,0,6.6,True,False
+LOT-20260519-745,2026-05-19,Petit Guerlain unisex,Guerlain,,Ligne A,M. Martin,1628,100.44,True,,0,11.0,True,False
+LOT-20260520-146,2026-05-20,Petit Guerlain unisex,Guerlain,,Ligne C,M. Martin,2235,99.57,True,,0,13.5,True,False
+LOT-20260521-188,2026-05-21,Petit Guerlain unisex,Guerlain,,Ligne D,Mme. Laurent,1376,98.9,True,,0,22.6,True,False
+LOT-20260522-646,2026-05-22,Petit Guerlain unisex,Guerlain,,Ligne B,M. Mbaye,1250,99.52,True,,0,19.4,True,False
+LOT-20260523-793,2026-05-23,Petit Guerlain unisex,Guerlain,,Ligne B,M. Dupont,2428,100.11,True,,0,19.9,True,False
+LOT-20260524-142,2026-05-24,Petit Guerlain unisex,Guerlain,,Ligne B,M. Mbaye,810,99.96,True,,0,12.9,True,False
+LOT-20260525-316,2026-05-25,Petit Guerlain unisex,Guerlain,,Ligne C,Mme. Laurent,1645,101.15,True,,0,16.0,True,False
+LOT-20260526-217,2026-05-26,Petit Guerlain unisex,Guerlain,,Ligne D,M. Martin,1171,98.82,True,,0,16.3,True,False
+LOT-20260527-174,2026-05-27,Petit Guerlain unisex,Guerlain,,Ligne C,M. Mbaye,1395,100.95,True,,0,21.4,True,False
+LOT-20260428-231,2026-04-28,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne C,Mme. Chen,2174,99.32,True,,0,16.6,True,False
+LOT-20260429-561,2026-04-29,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne C,M. Mbaye,1472,99.55,True,,0,26.3,False,False
+LOT-20260430-538,2026-04-30,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne D,M. Mbaye,1145,96.92,True,,0,19.7,True,True
+LOT-20260501-960,2026-05-01,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne C,M. Mbaye,1536,101.06,True,,0,19.0,True,False
+LOT-20260502-598,2026-05-02,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,M. Martin,1929,99.94,True,,0,17.2,True,False
+LOT-20260503-301,2026-05-03,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne A,M. Martin,1339,100.07,True,,0,17.9,True,False
+LOT-20260504-692,2026-05-04,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne D,Mme. Laurent,1629,100.29,True,,0,18.2,True,False
+LOT-20260505-474,2026-05-05,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne D,M. Martin,1603,100.86,True,,0,17.7,True,False
+LOT-20260506-622,2026-05-06,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,M. Martin,985,100.07,True,,0,10.0,True,False
+LOT-20260507-243,2026-05-07,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,Mme. Chen,1713,100.8,True,,0,19.4,True,False
+LOT-20260508-467,2026-05-08,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne A,Mme. Laurent,882,100.79,True,,0,6.4,True,False
+LOT-20260509-630,2026-05-09,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne C,M. Dupont,2420,101.64,True,,0,17.4,True,False
+LOT-20260510-820,2026-05-10,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,Mme. Chen,1867,100.66,True,,0,13.8,True,False
+LOT-20260511-769,2026-05-11,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne D,Mme. Laurent,1575,100.64,True,,0,13.8,True,False
+LOT-20260512-628,2026-05-12,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne A,M. Martin,1631,99.87,True,,0,25.7,False,False
+LOT-20260513-242,2026-05-13,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,Mme. Laurent,1700,99.42,True,,0,18.9,True,False
+LOT-20260514-470,2026-05-14,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne A,Mme. Chen,2032,100.31,True,,0,20.0,True,False
+LOT-20260515-791,2026-05-15,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,M. Dupont,1780,100.21,True,,0,19.5,True,False
+LOT-20260516-230,2026-05-16,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,M. Dupont,1974,101.56,True,,0,17.8,True,False
+LOT-20260517-270,2026-05-17,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne A,M. Mbaye,1328,100.18,True,,0,22.2,True,False
+LOT-20260518-187,2026-05-18,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne D,M. Martin,1243,101.38,True,,0,22.7,True,False
+LOT-20260519-246,2026-05-19,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,M. Mbaye,2427,100.78,True,,0,13.4,True,False
+LOT-20260520-564,2026-05-20,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne B,M. Martin,2021,101.04,True,,0,13.4,True,False
+LOT-20260521-980,2026-05-21,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne A,M. Martin,1832,100.57,True,,0,15.0,True,False
+LOT-20260522-615,2026-05-22,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne A,Mme. Chen,2340,99.93,True,,0,19.3,True,False
+LOT-20260523-634,2026-05-23,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne D,Mme. Chen,1661,99.8,True,,0,19.7,True,False
+LOT-20260524-458,2026-05-24,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne D,Mme. Laurent,2006,101.7,True,,0,19.8,True,False
+LOT-20260525-360,2026-05-25,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne D,M. Mbaye,1777,100.21,True,,0,21.9,True,False
+LOT-20260526-293,2026-05-26,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne A,Mme. Chen,811,101.24,True,,0,13.1,True,False
+LOT-20260527-770,2026-05-27,Guerlain Eau De Guerlain,Guerlain,Eau de Cologne,Ligne C,M. Mbaye,1220,100.29,True,,0,20.8,True,False
+LOT-20260428-975,2026-04-28,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,Mme. Chen,1897,99.63,True,,0,23.5,True,False
+LOT-20260429-665,2026-04-29,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne C,M. Martin,2405,99.56,True,,0,18.5,True,False
+LOT-20260430-452,2026-04-30,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,Mme. Chen,2385,100.1,True,,0,18.1,True,False
+LOT-20260501-901,2026-05-01,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne A,Mme. Laurent,2232,98.72,True,,0,12.2,True,False
+LOT-20260502-498,2026-05-02,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne D,M. Dupont,2102,97.5,True,,0,14.6,True,True
+LOT-20260503-165,2026-05-03,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne D,M. Martin,1338,98.79,True,,0,9.4,True,False
+LOT-20260504-771,2026-05-04,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,Mme. Chen,1867,99.95,True,,0,12.7,True,False
+LOT-20260505-549,2026-05-05,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne A,M. Martin,821,101.47,True,,0,22.0,True,False
+LOT-20260506-622,2026-05-06,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne A,Mme. Laurent,1856,99.56,True,,0,27.0,False,False
+LOT-20260507-188,2026-05-07,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne A,M. Dupont,1365,100.64,True,,0,16.7,True,False
+LOT-20260508-192,2026-05-08,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne C,Mme. Laurent,1925,98.33,True,,0,27.2,False,False
+LOT-20260509-720,2026-05-09,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne A,M. Martin,1198,98.79,True,,0,11.4,True,False
+LOT-20260510-174,2026-05-10,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne C,Mme. Chen,1830,101.27,True,,0,27.8,False,False
+LOT-20260511-486,2026-05-11,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne D,M. Martin,1953,100.85,True,,0,20.3,True,False
+LOT-20260512-982,2026-05-12,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,Mme. Laurent,856,100.23,True,,0,21.4,True,False
+LOT-20260513-919,2026-05-13,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne C,Mme. Laurent,1446,100.46,True,,0,19.1,True,False
+LOT-20260514-394,2026-05-14,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,Mme. Chen,990,100.33,True,,0,17.7,True,False
+LOT-20260515-421,2026-05-15,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,Mme. Chen,1524,99.47,True,,0,16.9,True,False
+LOT-20260516-854,2026-05-16,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,M. Martin,1208,98.39,True,,0,17.6,True,False
+LOT-20260517-464,2026-05-17,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne D,M. Martin,1119,98.83,True,,0,13.6,True,False
+LOT-20260518-106,2026-05-18,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne C,Mme. Chen,2365,100.6,True,,0,23.6,True,False
+LOT-20260519-688,2026-05-19,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,M. Martin,1362,101.22,True,,0,11.7,True,False
+LOT-20260520-231,2026-05-20,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne C,Mme. Chen,910,99.13,True,,0,21.8,True,False
+LOT-20260521-981,2026-05-21,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne C,M. Dupont,2205,99.17,True,,0,17.1,True,False
+LOT-20260522-112,2026-05-22,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne C,Mme. Laurent,2180,100.52,True,,0,14.1,True,False
+LOT-20260523-661,2026-05-23,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne D,Mme. Chen,1338,100.06,True,,0,12.7,True,False
+LOT-20260524-315,2026-05-24,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne B,M. Martin,1658,99.39,True,,0,19.3,True,False
+LOT-20260525-234,2026-05-25,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne D,Mme. Chen,1979,99.04,True,,0,19.8,True,False
+LOT-20260526-300,2026-05-26,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne D,Mme. Chen,1098,100.22,True,,0,20.2,True,False
+LOT-20260527-237,2026-05-27,Vetiver Guerlain,Guerlain,Eau de Toilette,Ligne A,Mme. Chen,2091,100.4,True,,0,23.5,True,False
+LOT-20260428-201,2026-04-28,Lancome,Lancome,,Ligne A,Mme. Chen,2214,99.82,True,,0,16.3,True,False
+LOT-20260429-862,2026-04-29,Lancome,Lancome,,Ligne C,M. Dupont,1485,99.96,True,,0,20.2,True,False
+LOT-20260430-521,2026-04-30,Lancome,Lancome,,Ligne B,M. Mbaye,1048,100.22,True,,0,18.2,True,False
+LOT-20260501-463,2026-05-01,Lancome,Lancome,,Ligne D,M. Martin,1465,99.43,True,,0,15.3,True,False
+LOT-20260502-393,2026-05-02,Lancome,Lancome,,Ligne C,Mme. Chen,1749,98.52,True,,0,25.0,False,False
+LOT-20260503-746,2026-05-03,Lancome,Lancome,,Ligne B,M. Mbaye,2054,99.35,True,,0,15.2,True,False
+LOT-20260504-424,2026-05-04,Lancome,Lancome,,Ligne D,M. Mbaye,2137,99.19,True,,0,21.6,True,False
+LOT-20260505-865,2026-05-05,Lancome,Lancome,,Ligne B,Mme. Laurent,2002,99.71,True,,0,23.0,True,False
+LOT-20260506-777,2026-05-06,Lancome,Lancome,,Ligne A,M. Dupont,1315,99.66,True,,0,19.1,True,False
+LOT-20260507-165,2026-05-07,Lancome,Lancome,,Ligne A,M. Dupont,1769,98.86,True,,0,26.6,False,False
+LOT-20260508-368,2026-05-08,Lancome,Lancome,,Ligne B,M. Mbaye,2065,99.2,True,,0,19.2,True,False
+LOT-20260509-553,2026-05-09,Lancome,Lancome,,Ligne C,M. Mbaye,2083,100.53,True,,0,19.7,True,False
+LOT-20260510-984,2026-05-10,Lancome,Lancome,,Ligne B,M. Martin,1775,100.22,True,,0,17.5,True,False
+LOT-20260511-281,2026-05-11,Lancome,Lancome,,Ligne C,M. Mbaye,2010,100.17,True,,0,17.4,True,False
+LOT-20260512-593,2026-05-12,Lancome,Lancome,,Ligne B,M. Mbaye,1905,100.36,True,,0,26.8,False,False
+LOT-20260513-110,2026-05-13,Lancome,Lancome,,Ligne A,Mme. Chen,800,99.81,True,,0,12.5,True,False
+LOT-20260514-873,2026-05-14,Lancome,Lancome,,Ligne A,M. Martin,1777,100.2,True,,0,28.3,False,False
+LOT-20260515-482,2026-05-15,Lancome,Lancome,,Ligne D,Mme. Chen,1186,99.42,True,,0,24.6,False,False
+LOT-20260516-325,2026-05-16,Lancome,Lancome,,Ligne C,M. Mbaye,1338,101.47,True,,0,15.8,True,False
+LOT-20260517-764,2026-05-17,Lancome,Lancome,,Ligne B,M. Mbaye,2321,100.22,True,,0,24.5,False,False
+LOT-20260518-213,2026-05-18,Lancome,Lancome,,Ligne C,M. Dupont,2104,99.65,True,,0,17.2,True,False
+LOT-20260519-255,2026-05-19,Lancome,Lancome,,Ligne A,Mme. Laurent,901,99.06,False,Bouchon défectueux,29,13.9,False,False
+LOT-20260520-192,2026-05-20,Lancome,Lancome,,Ligne D,M. Mbaye,1108,96.02,True,,0,13.1,True,True
+LOT-20260521-574,2026-05-21,Lancome,Lancome,,Ligne A,M. Mbaye,2227,99.86,True,,0,14.9,True,False
+LOT-20260522-894,2026-05-22,Lancome,Lancome,,Ligne D,M. Dupont,1603,100.16,True,,0,11.8,True,False
+LOT-20260523-224,2026-05-23,Lancome,Lancome,,Ligne D,M. Dupont,2373,100.15,False,Dosage hors tolérance,26,21.3,False,False
+LOT-20260524-633,2026-05-24,Lancome,Lancome,,Ligne C,Mme. Laurent,2163,98.38,True,,0,19.5,True,False
+LOT-20260525-744,2026-05-25,Lancome,Lancome,,Ligne C,Mme. Laurent,2291,99.33,True,,0,13.2,True,True
+LOT-20260526-469,2026-05-26,Lancome,Lancome,,Ligne C,M. Dupont,906,101.06,True,,0,19.7,True,False
+LOT-20260527-271,2026-05-27,Lancome,Lancome,,Ligne A,M. Martin,2426,99.06,True,,0,17.8,True,False
+LOT-20260428-902,2026-04-28,Lancome Idole,Lancome,Eau de Parfum,Ligne B,Mme. Chen,2214,100.54,True,,0,18.3,True,False
+LOT-20260429-193,2026-04-29,Lancome Idole,Lancome,Eau de Parfum,Ligne B,M. Martin,2204,100.86,False,Dosage hors tolérance,46,14.3,False,False
+LOT-20260430-910,2026-04-30,Lancome Idole,Lancome,Eau de Parfum,Ligne B,M. Dupont,1019,99.87,False,Étiquetage incorrect,29,12.3,False,False
+LOT-20260501-805,2026-05-01,Lancome Idole,Lancome,Eau de Parfum,Ligne D,M. Martin,1573,99.55,True,,0,14.4,True,False
+LOT-20260502-401,2026-05-02,Lancome Idole,Lancome,Eau de Parfum,Ligne D,M. Mbaye,1911,99.1,True,,0,22.9,True,False
+LOT-20260503-988,2026-05-03,Lancome Idole,Lancome,Eau de Parfum,Ligne C,M. Mbaye,2026,100.93,True,,0,20.4,True,False
+LOT-20260504-654,2026-05-04,Lancome Idole,Lancome,Eau de Parfum,Ligne A,M. Martin,1551,99.4,True,,0,16.7,True,False
+LOT-20260505-977,2026-05-05,Lancome Idole,Lancome,Eau de Parfum,Ligne D,Mme. Laurent,1545,100.71,True,,0,18.6,True,False
+LOT-20260506-636,2026-05-06,Lancome Idole,Lancome,Eau de Parfum,Ligne C,M. Dupont,2199,101.91,True,,0,19.6,True,False
+LOT-20260507-198,2026-05-07,Lancome Idole,Lancome,Eau de Parfum,Ligne A,Mme. Laurent,1871,99.7,True,,0,16.8,True,False
+LOT-20260508-209,2026-05-08,Lancome Idole,Lancome,Eau de Parfum,Ligne D,M. Martin,1794,99.64,True,,0,17.4,True,False
+LOT-20260509-738,2026-05-09,Lancome Idole,Lancome,Eau de Parfum,Ligne A,Mme. Laurent,2236,100.12,True,,0,21.8,True,False
+LOT-20260510-771,2026-05-10,Lancome Idole,Lancome,Eau de Parfum,Ligne C,M. Martin,1806,99.7,True,,0,12.7,True,False
+LOT-20260511-861,2026-05-11,Lancome Idole,Lancome,Eau de Parfum,Ligne A,M. Dupont,1651,98.83,True,,0,20.0,True,False
+LOT-20260512-954,2026-05-12,Lancome Idole,Lancome,Eau de Parfum,Ligne B,M. Martin,1422,98.83,True,,0,9.4,True,False
+LOT-20260513-494,2026-05-13,Lancome Idole,Lancome,Eau de Parfum,Ligne D,M. Dupont,1188,100.47,True,,0,28.0,False,False
+LOT-20260514-884,2026-05-14,Lancome Idole,Lancome,Eau de Parfum,Ligne A,Mme. Laurent,2107,100.17,True,,0,21.4,True,False
+LOT-20260515-911,2026-05-15,Lancome Idole,Lancome,Eau de Parfum,Ligne D,M. Mbaye,1169,100.07,True,,0,17.6,True,False
+LOT-20260516-422,2026-05-16,Lancome Idole,Lancome,Eau de Parfum,Ligne D,M. Mbaye,1926,100.56,True,,0,16.8,True,False
+LOT-20260517-723,2026-05-17,Lancome Idole,Lancome,Eau de Parfum,Ligne C,M. Mbaye,1292,99.93,True,,0,19.3,True,False
+LOT-20260518-563,2026-05-18,Lancome Idole,Lancome,Eau de Parfum,Ligne A,M. Martin,1716,98.97,True,,0,22.0,True,False
+LOT-20260519-238,2026-05-19,Lancome Idole,Lancome,Eau de Parfum,Ligne C,M. Martin,1418,98.32,True,,0,15.0,True,True
+LOT-20260520-623,2026-05-20,Lancome Idole,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,1939,100.5,True,,0,14.4,True,False
+LOT-20260521-371,2026-05-21,Lancome Idole,Lancome,Eau de Parfum,Ligne D,M. Martin,1551,99.77,True,,0,18.0,True,False
+LOT-20260522-322,2026-05-22,Lancome Idole,Lancome,Eau de Parfum,Ligne A,M. Martin,2303,100.69,True,,0,19.9,True,False
+LOT-20260523-757,2026-05-23,Lancome Idole,Lancome,Eau de Parfum,Ligne C,M. Mbaye,1415,98.0,True,,0,21.3,True,True
+LOT-20260524-936,2026-05-24,Lancome Idole,Lancome,Eau de Parfum,Ligne A,Mme. Chen,1689,101.48,True,,0,20.2,True,False
+LOT-20260525-155,2026-05-25,Lancome Idole,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,1424,99.83,True,,0,12.8,True,False
+LOT-20260526-151,2026-05-26,Lancome Idole,Lancome,Eau de Parfum,Ligne A,Mme. Laurent,2179,99.04,True,,0,16.8,True,False
+LOT-20260527-542,2026-05-27,Lancome Idole,Lancome,Eau de Parfum,Ligne A,M. Martin,1393,99.16,True,,0,17.3,True,False
+LOT-20260428-508,2026-04-28,Lancome Variety,Lancome,Eau de Parfum,Ligne B,Mme. Chen,1337,100.05,True,,0,20.1,True,False
+LOT-20260429-672,2026-04-29,Lancome Variety,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,1205,100.1,True,,0,19.9,True,False
+LOT-20260430-173,2026-04-30,Lancome Variety,Lancome,Eau de Parfum,Ligne D,Mme. Chen,1345,99.87,True,,0,10.1,True,False
+LOT-20260501-474,2026-05-01,Lancome Variety,Lancome,Eau de Parfum,Ligne B,M. Mbaye,1513,99.09,True,,0,17.4,True,False
+LOT-20260502-731,2026-05-02,Lancome Variety,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,2482,98.97,True,,0,20.4,True,False
+LOT-20260503-801,2026-05-03,Lancome Variety,Lancome,Eau de Parfum,Ligne B,M. Martin,1565,101.45,True,,0,22.9,True,False
+LOT-20260504-251,2026-05-04,Lancome Variety,Lancome,Eau de Parfum,Ligne D,M. Dupont,2479,99.67,True,,0,24.0,False,False
+LOT-20260505-439,2026-05-05,Lancome Variety,Lancome,Eau de Parfum,Ligne D,M. Martin,1228,99.83,True,,0,16.7,True,False
+LOT-20260506-847,2026-05-06,Lancome Variety,Lancome,Eau de Parfum,Ligne A,M. Mbaye,1089,99.68,True,,0,16.8,True,False
+LOT-20260507-274,2026-05-07,Lancome Variety,Lancome,Eau de Parfum,Ligne A,M. Dupont,923,99.98,True,,0,18.7,True,False
+LOT-20260508-497,2026-05-08,Lancome Variety,Lancome,Eau de Parfum,Ligne A,M. Mbaye,2152,100.48,True,,0,18.0,True,False
+LOT-20260509-988,2026-05-09,Lancome Variety,Lancome,Eau de Parfum,Ligne C,Mme. Chen,2129,100.83,True,,0,22.8,True,False
+LOT-20260510-987,2026-05-10,Lancome Variety,Lancome,Eau de Parfum,Ligne A,M. Dupont,2022,100.45,True,,0,12.1,True,False
+LOT-20260511-353,2026-05-11,Lancome Variety,Lancome,Eau de Parfum,Ligne C,M. Mbaye,1884,97.95,True,,0,21.7,True,False
+LOT-20260512-740,2026-05-12,Lancome Variety,Lancome,Eau de Parfum,Ligne C,Mme. Chen,1419,99.38,True,,0,17.1,True,False
+LOT-20260513-934,2026-05-13,Lancome Variety,Lancome,Eau de Parfum,Ligne D,Mme. Laurent,860,99.51,True,,0,10.8,True,False
+LOT-20260514-189,2026-05-14,Lancome Variety,Lancome,Eau de Parfum,Ligne B,Mme. Chen,2294,100.89,True,,0,21.0,True,False
+LOT-20260515-346,2026-05-15,Lancome Variety,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,1973,100.01,True,,0,7.6,True,False
+LOT-20260516-768,2026-05-16,Lancome Variety,Lancome,Eau de Parfum,Ligne B,Mme. Chen,1083,99.75,True,,0,19.6,True,False
+LOT-20260517-888,2026-05-17,Lancome Variety,Lancome,Eau de Parfum,Ligne A,Mme. Laurent,1097,98.88,True,,0,18.7,True,False
+LOT-20260518-425,2026-05-18,Lancome Variety,Lancome,Eau de Parfum,Ligne D,M. Mbaye,1098,100.25,True,,0,20.3,True,False
+LOT-20260519-553,2026-05-19,Lancome Variety,Lancome,Eau de Parfum,Ligne B,M. Dupont,2327,100.49,True,,0,14.1,True,False
+LOT-20260520-234,2026-05-20,Lancome Variety,Lancome,Eau de Parfum,Ligne B,M. Martin,1178,99.42,True,,0,17.4,True,True
+LOT-20260521-337,2026-05-21,Lancome Variety,Lancome,Eau de Parfum,Ligne D,M. Mbaye,1272,99.84,True,,0,14.3,True,False
+LOT-20260522-288,2026-05-22,Lancome Variety,Lancome,Eau de Parfum,Ligne A,M. Mbaye,1593,99.28,True,,0,14.5,True,False
+LOT-20260523-522,2026-05-23,Lancome Variety,Lancome,Eau de Parfum,Ligne D,M. Martin,1255,100.35,True,,0,24.8,False,False
+LOT-20260524-601,2026-05-24,Lancome Variety,Lancome,Eau de Parfum,Ligne A,M. Martin,2208,98.86,True,,0,11.5,True,False
+LOT-20260525-852,2026-05-25,Lancome Variety,Lancome,Eau de Parfum,Ligne A,M. Martin,2488,100.99,True,,0,17.2,True,False
+LOT-20260526-211,2026-05-26,Lancome Variety,Lancome,Eau de Parfum,Ligne D,M. Dupont,1724,99.84,True,,0,22.2,True,False
+LOT-20260527-671,2026-05-27,Lancome Variety,Lancome,Eau de Parfum,Ligne D,M. Mbaye,1593,99.65,True,,0,25.3,False,False
+LOT-20260428-892,2026-04-28,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,Mme. Chen,2494,100.21,True,,0,16.0,True,False
+LOT-20260429-949,2026-04-29,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,Mme. Chen,2123,101.95,True,,0,15.6,True,False
+LOT-20260430-523,2026-04-30,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,Mme. Chen,1462,100.27,True,,0,19.2,True,False
+LOT-20260501-192,2026-05-01,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne A,M. Dupont,1312,101.19,True,,0,24.2,False,False
+LOT-20260502-216,2026-05-02,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,Mme. Chen,2246,99.89,True,,0,15.0,True,False
+LOT-20260503-663,2026-05-03,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,1579,96.8,True,,0,15.3,True,True
+LOT-20260504-989,2026-05-04,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne D,M. Mbaye,1096,101.82,True,,0,18.5,True,False
+LOT-20260505-741,2026-05-05,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,M. Dupont,1170,99.34,True,,0,18.7,True,False
+LOT-20260506-569,2026-05-06,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,1819,98.97,True,,0,14.1,True,False
+LOT-20260507-702,2026-05-07,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,M. Martin,2150,100.87,True,,0,15.4,True,False
+LOT-20260508-384,2026-05-08,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne A,M. Mbaye,2069,99.48,True,,0,20.1,True,False
+LOT-20260509-137,2026-05-09,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne A,M. Dupont,1097,101.12,True,,0,20.9,True,False
+LOT-20260510-211,2026-05-10,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,Mme. Chen,1653,100.46,True,,0,15.0,True,False
+LOT-20260511-867,2026-05-11,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne D,M. Dupont,1985,98.4,True,,0,24.0,False,False
+LOT-20260512-876,2026-05-12,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,M. Mbaye,1675,99.31,True,,0,17.0,True,False
+LOT-20260513-639,2026-05-13,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne A,Mme. Chen,1647,101.26,True,,0,20.2,True,False
+LOT-20260514-841,2026-05-14,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,M. Mbaye,2210,100.65,True,,0,26.7,False,False
+LOT-20260515-638,2026-05-15,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne D,Mme. Chen,1977,99.34,True,,0,21.7,True,False
+LOT-20260516-927,2026-05-16,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne A,M. Dupont,1168,99.78,True,,0,19.1,True,False
+LOT-20260517-576,2026-05-17,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne D,Mme. Chen,2080,101.46,True,,0,20.0,True,False
+LOT-20260518-146,2026-05-18,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,M. Mbaye,1483,100.74,True,,0,22.3,True,False
+LOT-20260519-909,2026-05-19,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,M. Mbaye,938,99.71,True,,0,14.6,True,False
+LOT-20260520-505,2026-05-20,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,Mme. Chen,2283,99.62,True,,0,10.1,True,False
+LOT-20260521-585,2026-05-21,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,Mme. Chen,2432,97.98,True,,0,13.6,True,True
+LOT-20260522-902,2026-05-22,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,M. Martin,2467,100.07,True,,0,16.9,True,False
+LOT-20260523-648,2026-05-23,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,M. Dupont,838,100.43,True,,0,21.3,True,False
+LOT-20260524-252,2026-05-24,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne B,M. Martin,1374,100.53,True,,0,15.7,True,False
+LOT-20260525-720,2026-05-25,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,M. Dupont,1597,99.48,True,,0,19.1,True,False
+LOT-20260526-378,2026-05-26,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne C,Mme. Laurent,1647,100.18,True,,0,24.4,False,False
+LOT-20260527-637,2026-05-27,Lancome Santal Kardamon,Lancome,Eau de Parfum,Ligne A,Mme. Chen,1419,100.27,True,,0,20.9,True,False
+LOT-20260428-618,2026-04-28,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne D,M. Martin,851,100.94,True,,0,22.7,True,False
+LOT-20260429-417,2026-04-29,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,2388,100.41,True,,0,12.8,True,False
+LOT-20260430-841,2026-04-30,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne A,M. Martin,874,100.53,True,,0,15.4,True,False
+LOT-20260501-992,2026-05-01,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,M. Dupont,978,99.97,True,,0,20.3,True,False
+LOT-20260502-691,2026-05-02,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,M. Martin,2353,101.38,True,,0,18.1,True,False
+LOT-20260503-426,2026-05-03,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne A,M. Martin,2382,99.86,True,,0,24.8,False,False
+LOT-20260504-673,2026-05-04,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,M. Martin,1852,100.24,True,,0,28.4,False,False
+LOT-20260505-350,2026-05-05,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne B,M. Dupont,1150,100.57,True,,0,11.0,True,False
+LOT-20260506-582,2026-05-06,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne D,M. Martin,2183,100.49,True,,0,19.5,True,False
+LOT-20260507-464,2026-05-07,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne A,Mme. Chen,1439,100.73,True,,0,20.7,True,False
+LOT-20260508-681,2026-05-08,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,Mme. Chen,1069,100.19,True,,0,13.1,True,False
+LOT-20260509-581,2026-05-09,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,Mme. Chen,1274,99.48,True,,0,14.6,True,False
+LOT-20260510-287,2026-05-10,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne D,M. Dupont,2232,99.37,True,,0,20.4,True,False
+LOT-20260511-166,2026-05-11,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,M. Martin,1773,101.31,True,,0,19.6,True,False
+LOT-20260512-688,2026-05-12,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne A,M. Mbaye,1060,98.95,True,,0,19.8,True,False
+LOT-20260513-645,2026-05-13,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne D,Mme. Chen,1744,100.87,True,,0,15.6,True,False
+LOT-20260514-167,2026-05-14,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,M. Martin,1497,100.09,True,,0,18.1,True,False
+LOT-20260515-810,2026-05-15,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne D,M. Dupont,1283,99.54,True,,0,20.6,True,False
+LOT-20260516-706,2026-05-16,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne D,M. Dupont,2020,99.96,True,,0,19.7,True,False
+LOT-20260517-712,2026-05-17,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne A,M. Dupont,1022,99.39,True,,0,16.3,True,False
+LOT-20260518-322,2026-05-18,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,2473,100.66,True,,0,16.5,True,False
+LOT-20260519-563,2026-05-19,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,M. Mbaye,1888,101.5,True,,0,16.4,True,False
+LOT-20260520-683,2026-05-20,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne C,M. Dupont,2426,99.98,True,,0,21.7,True,False
+LOT-20260521-696,2026-05-21,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne A,M. Mbaye,816,98.88,True,,0,11.0,True,False
+LOT-20260522-662,2026-05-22,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne B,Mme. Chen,908,96.18,False,Étiquetage incorrect,2,23.1,False,True
+LOT-20260523-819,2026-05-23,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne B,Mme. Laurent,2008,99.38,True,,0,28.2,False,False
+LOT-20260524-586,2026-05-24,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne B,M. Mbaye,1084,99.43,True,,0,18.7,True,False
+LOT-20260525-993,2026-05-25,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne D,Mme. Chen,2172,100.75,True,,0,26.0,False,False
+LOT-20260526-239,2026-05-26,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne D,M. Martin,973,101.96,True,,0,22.8,True,False
+LOT-20260527-284,2026-05-27,Lancome Idole Nectar,Lancome,Eau de Parfum,Ligne B,Mme. Chen,1730,100.87,True,,0,20.4,True,False

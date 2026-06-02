@@ -1,0 +1,3485 @@
+[
+  {
+    "Name": "Chanel Chance",
+    "Brand": "Chanel",
+    "Year": "2005",
+    "rating": "4.10",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/chanel-chance.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/chanel-chance.webp",
+    "Gender": "women",
+    "Price": "299.99",
+    "OilType": "Eau de Toilette",
+    "Longevity": "Long Lasting",
+    "Sillage": "Strong",
+    "Confidence": "low",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "Iris",
+      "Jasmine",
+      "Vanilla",
+      "Patchouli",
+      "Musk"
+    ],
+    "Main Accords": [
+      "musky",
+      "patchouli",
+      "powdery",
+      "white floral",
+      "woody",
+      "soft spicy",
+      "earthy",
+      "vanilla",
+      "warm spicy",
+      "iris"
+    ],
+    "Main Accords Percentage": {
+      "musky": "Dominant",
+      "patchouli": "Dominant",
+      "powdery": "Dominant",
+      "white floral": "Dominant",
+      "woody": "Prominent",
+      "soft spicy": "Prominent",
+      "earthy": "Prominent",
+      "vanilla": "Moderate",
+      "warm spicy": "Moderate",
+      "iris": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "fall",
+        "score": 3.288
+      },
+      {
+        "name": "winter",
+        "score": 2.491
+      },
+      {
+        "name": "spring",
+        "score": 0
+      },
+      {
+        "name": "summer",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "night out",
+        "score": 1.852
+      },
+      {
+        "name": "professional",
+        "score": 1.035
+      },
+      {
+        "name": "casual",
+        "score": 0
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Pink Pepper",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pink%20Pepper.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "Iris",
+          "imageUrl": "https://cdn.fragella.com/note_images/Iris.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        },
+        {
+          "name": "Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "Vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/244961.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/chanel/chanel-chance/edt?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#244961"
+  },
+  {
+    "Name": "Chanel Chance Eau Vive",
+    "Brand": "Chanel",
+    "Year": "2015",
+    "rating": "3.94",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/chanel-chance-eau-vive.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/chanel-chance-eau-vive.webp",
+    "Gender": "women",
+    "Price": "310.99",
+    "OilType": "Eau de Toilette",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "High",
+    "Price Value": "overpriced",
+    "General Notes": [
+      "Citruses",
+      "Grapefruit",
+      "Blood Orange",
+      "White Musk",
+      "Jasmine",
+      "Iris",
+      "Cedar",
+      "Vetiver"
+    ],
+    "Main Accords": [
+      "citrus",
+      "woody",
+      "fresh spicy",
+      "powdery",
+      "white floral",
+      "aromatic",
+      "musky"
+    ],
+    "Main Accords Percentage": {
+      "citrus": "Dominant",
+      "woody": "Moderate",
+      "fresh spicy": "Moderate",
+      "powdery": "Moderate",
+      "white floral": "Moderate",
+      "aromatic": "Moderate",
+      "musky": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 1.222
+      },
+      {
+        "name": "summer",
+        "score": 1
+      },
+      {
+        "name": "fall",
+        "score": 0.873
+      },
+      {
+        "name": "winter",
+        "score": 0.364
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 1.9
+      },
+      {
+        "name": "casual",
+        "score": 0.9
+      },
+      {
+        "name": "night out",
+        "score": 0.405
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Blood Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Blood%20Orange.png"
+        },
+        {
+          "name": "Grapefruit",
+          "imageUrl": "https://cdn.fragella.com/note_images/Grapefruit.png"
+        },
+        {
+          "name": "Citruses",
+          "imageUrl": "https://cdn.fragella.com/note_images/Citruses.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "White Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/White%20Musk.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Vetiver",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vetiver.png"
+        },
+        {
+          "name": "Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        },
+        {
+          "name": "Iris",
+          "imageUrl": "https://cdn.fragella.com/note_images/Iris.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/296558.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/chanel/chanel-chance-eau-vive/edt?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#296558"
+  },
+  {
+    "Name": "Chanel Chance Eau Fraiche",
+    "Brand": "Chanel",
+    "Year": "2007",
+    "rating": "4.00",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/chanel-chance-eau-fraiche.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/chanel-chance-eau-fraiche.webp",
+    "Gender": "women",
+    "Price": "149.99",
+    "OilType": "Eau de Toilette",
+    "Longevity": "Long Lasting",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "Water Hyacinth",
+      "Pink Pepper",
+      "Iris",
+      "Amber",
+      "White Musk"
+    ],
+    "Main Accords": [
+      "woody",
+      "citrus",
+      "aromatic",
+      "floral",
+      "musky",
+      "powdery",
+      "earthy",
+      "white floral",
+      "patchouli",
+      "fresh"
+    ],
+    "Main Accords Percentage": {
+      "woody": "Dominant",
+      "citrus": "Dominant",
+      "aromatic": "Moderate",
+      "floral": "Moderate",
+      "musky": "Moderate",
+      "powdery": "Moderate",
+      "earthy": "Moderate",
+      "white floral": "Moderate",
+      "patchouli": "Moderate",
+      "fresh": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.298
+      },
+      {
+        "name": "fall",
+        "score": 2.106
+      },
+      {
+        "name": "summer",
+        "score": 1.41
+      },
+      {
+        "name": "winter",
+        "score": 1.076
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 2.406
+      },
+      {
+        "name": "casual",
+        "score": 1.699
+      },
+      {
+        "name": "night out",
+        "score": 0.477
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Lemon",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lemon.png"
+        },
+        {
+          "name": "Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        },
+        {
+          "name": "Citron",
+          "imageUrl": "https://cdn.fragella.com/note_images/Citron.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Water Hyacinth",
+          "imageUrl": "https://cdn.fragella.com/note_images/Water%20Hyacinth.png"
+        },
+        {
+          "name": "Pink Pepper",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pink%20Pepper.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "White Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/White%20Musk.png"
+        },
+        {
+          "name": "Patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        },
+        {
+          "name": "Vetiver",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vetiver.png"
+        },
+        {
+          "name": "Teak Wood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Teak%20Wood.png"
+        },
+        {
+          "name": "Iris",
+          "imageUrl": "https://cdn.fragella.com/note_images/Iris.png"
+        },
+        {
+          "name": "Amber",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amber.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/315035.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/chanel/chanel-chance-eau-fraiche/edt?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#315035"
+  },
+  {
+    "Name": "Chanel Chance Eau Tendre",
+    "Brand": "Chanel",
+    "Year": "2010",
+    "rating": "3.95",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/chanel-chance-eau-tendre.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/chanel-chance-eau-tendre.webp",
+    "Gender": "women",
+    "Price": "208.99",
+    "OilType": "Eau de Toilette",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "overpriced",
+    "General Notes": [
+      "Jasmine",
+      "Hyacinth",
+      "Amber",
+      "Virginia Cedar",
+      "Grapefruit"
+    ],
+    "Main Accords": [
+      "floral",
+      "fruity",
+      "citrus",
+      "sweet",
+      "fresh spicy",
+      "powdery",
+      "white floral",
+      "musky",
+      "green",
+      "iris"
+    ],
+    "Main Accords Percentage": {
+      "floral": "Dominant",
+      "fruity": "Dominant",
+      "citrus": "Dominant",
+      "sweet": "Prominent",
+      "fresh spicy": "Prominent",
+      "powdery": "Prominent",
+      "white floral": "Moderate",
+      "musky": "Moderate",
+      "green": "Moderate",
+      "iris": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.192
+      },
+      {
+        "name": "summer",
+        "score": 1.154
+      },
+      {
+        "name": "fall",
+        "score": 0.567
+      },
+      {
+        "name": "winter",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 1.858
+      },
+      {
+        "name": "professional",
+        "score": 1.585
+      },
+      {
+        "name": "night out",
+        "score": 0.567
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Quince",
+          "imageUrl": "https://cdn.fragella.com/note_images/Quince.png"
+        },
+        {
+          "name": "Grapefruit",
+          "imageUrl": "https://cdn.fragella.com/note_images/Grapefruit.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Hyacinth",
+          "imageUrl": "https://cdn.fragella.com/note_images/Hyacinth.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "Iris",
+          "imageUrl": "https://cdn.fragella.com/note_images/Iris.png"
+        },
+        {
+          "name": "Virginia Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Virginia%20Cedar.png"
+        },
+        {
+          "name": "Amber",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amber.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/317779.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/chanel/chanel-chance-eau-tendre/edt?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#317779"
+  },
+  {
+    "Name": "Chance Parfum for women",
+    "Brand": "Chanel",
+    "Year": "2003",
+    "rating": "3.96",
+    "Country": "",
+    "Image URL": "https://cdn.fragella.com/images/chance-parfum-chanel-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/chance-parfum-chanel-for-women.webp",
+    "Gender": "women",
+    "Price": "35",
+    "OilType": "Eau de Parfum",
+    "Longevity": "Long Lasting",
+    "Sillage": "Strong",
+    "Confidence": "low",
+    "Popularity": "Medium",
+    "Price Value": "okay",
+    "General Notes": [
+      "jasmine",
+      "mandarin orange",
+      "orange blossom",
+      "rose",
+      "violet",
+      "heliotrope",
+      "iris",
+      "muguet",
+      "vanilla",
+      "ambroxan",
+      "musk",
+      "tonka bean",
+      "white musk"
+    ],
+    "Main Accords": [
+      "powdery",
+      "iris",
+      "white floral",
+      "gourmand",
+      "musky",
+      "vanilla",
+      "violet",
+      "earthy",
+      "floral",
+      "sweet"
+    ],
+    "Main Accords Percentage": {
+      "powdery": "Dominant",
+      "iris": "Dominant",
+      "white floral": "Dominant",
+      "gourmand": "Dominant",
+      "musky": "Prominent",
+      "vanilla": "Prominent",
+      "violet": "Moderate",
+      "earthy": "Moderate",
+      "floral": "Moderate",
+      "sweet": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "fall",
+        "score": 1.119
+      },
+      {
+        "name": "winter",
+        "score": 0.684
+      },
+      {
+        "name": "spring",
+        "score": 0.45
+      },
+      {
+        "name": "summer",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "night out",
+        "score": 1.243
+      },
+      {
+        "name": "professional",
+        "score": 0.6
+      },
+      {
+        "name": "casual",
+        "score": 0.579
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "mandarin orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mandarin%20Orange.png"
+        },
+        {
+          "name": "orange blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        },
+        {
+          "name": "rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        },
+        {
+          "name": "violet",
+          "imageUrl": "https://cdn.fragella.com/note_images/Violet.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "heliotrope",
+          "imageUrl": "https://cdn.fragella.com/note_images/Heliotrope.png"
+        },
+        {
+          "name": "iris",
+          "imageUrl": "https://cdn.fragella.com/note_images/Iris.png"
+        },
+        {
+          "name": "muguet",
+          "imageUrl": "https://cdn.fragella.com/note_images/Muguet.png"
+        },
+        {
+          "name": "orange blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        },
+        {
+          "name": "vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "ambroxan",
+          "imageUrl": "https://cdn.fragella.com/note_images/Ambroxan.png"
+        },
+        {
+          "name": "musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "tonka bean",
+          "imageUrl": "https://cdn.fragella.com/note_images/Tonka%20Bean.png"
+        },
+        {
+          "name": "vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla.png"
+        },
+        {
+          "name": "white musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/White%20Musk.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/chance-parfum-chanel-for-women.jpg"
+    ]
+  },
+  {
+    "Name": "Dior Dior Dior for women",
+    "Brand": "Dior",
+    "Year": "1976",
+    "rating": "4.30",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/dior-dior-dior-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/dior-dior-dior-for-women.webp",
+    "Gender": "women",
+    "Price": "",
+    "OilType": "",
+    "Longevity": "Long Lasting",
+    "Sillage": "Strong",
+    "Confidence": "low",
+    "Popularity": "Medium",
+    "Price Value": "okay",
+    "General Notes": [
+      "Aldehydes",
+      "Lilac",
+      "Jasmine",
+      "Narcissus",
+      "Lily-of-the-Valley",
+      "oak moss",
+      "Woodsy Notes",
+      "Amber"
+    ],
+    "Main Accords": [
+      "white floral",
+      "fresh",
+      "woody",
+      "green",
+      "floral",
+      "mossy",
+      "aldehydic",
+      "yellow floral",
+      "amber",
+      "earthy"
+    ],
+    "Main Accords Percentage": {
+      "white floral": "Dominant",
+      "fresh": "Dominant",
+      "woody": "Dominant",
+      "green": "Prominent",
+      "floral": "Prominent",
+      "mossy": "Prominent",
+      "aldehydic": "Prominent",
+      "yellow floral": "Prominent",
+      "amber": "Moderate",
+      "earthy": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.384
+      },
+      {
+        "name": "fall",
+        "score": 1.811
+      },
+      {
+        "name": "summer",
+        "score": 1.448
+      },
+      {
+        "name": "winter",
+        "score": 1.055
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 1.526
+      },
+      {
+        "name": "professional",
+        "score": 1.269
+      },
+      {
+        "name": "night out",
+        "score": 0.61
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Aldehydes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Aldehydes.png"
+        },
+        {
+          "name": "Lilac",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lilac.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Narcissus",
+          "imageUrl": "https://cdn.fragella.com/note_images/Narcissus.png"
+        },
+        {
+          "name": "Lily-of-the-Valley",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lily-of-the-valley.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "oak moss",
+          "imageUrl": "https://cdn.fragella.com/note_images/Oak%20Moss.png"
+        },
+        {
+          "name": "Woodsy Notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Woodsy%20Notes.png"
+        },
+        {
+          "name": "Amber",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amber.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/dior-dior-dior-for-women.jpg"
+    ],
+    "Purchase URL": "https://www.dior.com/en_us"
+  },
+  {
+    "Name": "Dior Me, Dior Me Not for women",
+    "Brand": "Dior",
+    "Year": "2004",
+    "rating": "3.72",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/dior-me,-dior-me-not-dior-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/dior-me,-dior-me-not-dior-for-women.webp",
+    "Gender": "women",
+    "Price": "49",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Strong",
+    "Confidence": "low",
+    "Popularity": "Low",
+    "Price Value": "okay",
+    "General Notes": [
+      "Water Notes",
+      "Sweet Pea",
+      "Peony",
+      "Freesia",
+      "Violet",
+      "Cherry",
+      "Musk"
+    ],
+    "Main Accords": [
+      "floral",
+      "fresh",
+      "aquatic",
+      "sweet",
+      "powdery",
+      "cherry",
+      "violet",
+      "musky"
+    ],
+    "Main Accords Percentage": {
+      "floral": "Dominant",
+      "fresh": "Prominent",
+      "aquatic": "Moderate",
+      "sweet": "Moderate",
+      "powdery": "Moderate",
+      "cherry": "Moderate",
+      "violet": "Moderate",
+      "musky": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 1.7
+      },
+      {
+        "name": "summer",
+        "score": 1.258
+      },
+      {
+        "name": "fall",
+        "score": 0.414
+      },
+      {
+        "name": "winter",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 2.22
+      },
+      {
+        "name": "night out",
+        "score": 0.414
+      },
+      {
+        "name": "professional",
+        "score": 0.294
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Water Notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Water%20Notes.png"
+        },
+        {
+          "name": "Sweet Pea",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sweet%20Pea.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Peony",
+          "imageUrl": "https://cdn.fragella.com/note_images/Peony.png"
+        },
+        {
+          "name": "Freesia",
+          "imageUrl": "https://cdn.fragella.com/note_images/Freesia.png"
+        },
+        {
+          "name": "Violet",
+          "imageUrl": "https://cdn.fragella.com/note_images/Violet.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Cherry",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cherry.png"
+        },
+        {
+          "name": "Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/dior-me-dior-me-not-dior-for-women.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancex.com/products/christian-dior/dior-me-dior-me-not-perfume"
+  },
+  {
+    "Name": "Lily Dior for women",
+    "Brand": "Dior",
+    "Year": "2004",
+    "rating": "4.06",
+    "Country": "",
+    "Image URL": "https://cdn.fragella.com/images/lily-dior-dior-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/lily-dior-dior-for-women.webp",
+    "Gender": "women",
+    "Price": "49",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "Low",
+    "Price Value": "overpriced",
+    "General Notes": [
+      "Lily-of-the-Valley",
+      "Ylang-Ylang",
+      "Jasmine",
+      "Rose"
+    ],
+    "Main Accords": [
+      "white floral",
+      "yellow floral",
+      "fresh",
+      "rose",
+      "floral",
+      "green",
+      "sweet"
+    ],
+    "Main Accords Percentage": {
+      "white floral": "Dominant",
+      "yellow floral": "Moderate",
+      "fresh": "Moderate",
+      "rose": "Moderate",
+      "floral": "Moderate",
+      "green": "Moderate",
+      "sweet": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 1.486
+      },
+      {
+        "name": "summer",
+        "score": 0.872
+      },
+      {
+        "name": "fall",
+        "score": 0
+      },
+      {
+        "name": "winter",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 1.23
+      },
+      {
+        "name": "professional",
+        "score": 0.423
+      },
+      {
+        "name": "night out",
+        "score": 0
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "muguet",
+          "imageUrl": "https://cdn.fragella.com/note_images/Muguet.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Lily-of-the-Valley",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lily-of-the-valley.png"
+        },
+        {
+          "name": "Ylang-Ylang",
+          "imageUrl": "https://cdn.fragella.com/note_images/Ylang-ylang.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/lily-dior-dior-for-women.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancex.com/products/christian-dior/lily-perfume"
+  },
+  {
+    "Name": "Miss Dior for women",
+    "Brand": "Dior",
+    "Year": "1947",
+    "rating": "4.26",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/miss-dior-dior-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/miss-dior-dior-for-women.webp",
+    "Gender": "women",
+    "Price": "49",
+    "OilType": "",
+    "Longevity": "Long Lasting",
+    "Sillage": "Strong",
+    "Confidence": "high",
+    "Popularity": "Medium",
+    "Price Value": "okay",
+    "General Notes": [
+      "Aldehydes",
+      "Galbanum",
+      "Clary Sage",
+      "Gardenia",
+      "Bergamot",
+      "Narcissus",
+      "Iris",
+      "Carnation",
+      "Orris Root",
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Rose",
+      "Neroli",
+      "Oakmoss",
+      "Leather",
+      "Vetiver",
+      "Patchouli",
+      "Labdanum",
+      "Amber",
+      "Sandalwood"
+    ],
+    "Main Accords": [
+      "aromatic",
+      "green",
+      "earthy",
+      "woody",
+      "white floral",
+      "mossy",
+      "aldehydic",
+      "fresh",
+      "iris",
+      "floral"
+    ],
+    "Main Accords Percentage": {
+      "aromatic": "Dominant",
+      "green": "Dominant",
+      "earthy": "Dominant",
+      "woody": "Dominant",
+      "white floral": "Dominant",
+      "mossy": "Prominent",
+      "aldehydic": "Prominent",
+      "fresh": "Prominent",
+      "iris": "Prominent",
+      "floral": "Prominent"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.84
+      },
+      {
+        "name": "fall",
+        "score": 1.683
+      },
+      {
+        "name": "summer",
+        "score": 1.29
+      },
+      {
+        "name": "winter",
+        "score": 0.693
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 2.593
+      },
+      {
+        "name": "casual",
+        "score": 1.145
+      },
+      {
+        "name": "night out",
+        "score": 0
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Aldehydes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Aldehydes.png"
+        },
+        {
+          "name": "Galbanum",
+          "imageUrl": "https://cdn.fragella.com/note_images/Galbanum.png"
+        },
+        {
+          "name": "Clary Sage",
+          "imageUrl": "https://cdn.fragella.com/note_images/Clary%20Sage.png"
+        },
+        {
+          "name": "Gardenia",
+          "imageUrl": "https://cdn.fragella.com/note_images/Gardenia.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Narcissus",
+          "imageUrl": "https://cdn.fragella.com/note_images/Narcissus.png"
+        },
+        {
+          "name": "Iris",
+          "imageUrl": "https://cdn.fragella.com/note_images/Iris.png"
+        },
+        {
+          "name": "Carnation",
+          "imageUrl": "https://cdn.fragella.com/note_images/Carnation.png"
+        },
+        {
+          "name": "Orris Root",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orris%20Root.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "Lily-of-the-Valley",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lily-of-the-valley.png"
+        },
+        {
+          "name": "Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        },
+        {
+          "name": "Neroli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Neroli.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Oakmoss",
+          "imageUrl": "https://cdn.fragella.com/note_images/Oakmoss.png"
+        },
+        {
+          "name": "Leather",
+          "imageUrl": "https://cdn.fragella.com/note_images/Leather.png"
+        },
+        {
+          "name": "Vetiver",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vetiver.png"
+        },
+        {
+          "name": "Patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        },
+        {
+          "name": "Labdanum",
+          "imageUrl": "https://cdn.fragella.com/note_images/Labdanum.png"
+        },
+        {
+          "name": "Amber",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amber.png"
+        },
+        {
+          "name": "Sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sandalwood.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/miss-dior-dior-for-women.jpg"
+    ],
+    "Purchase URL": "https://www.perfume.com/christian-dior/miss-dior-originale/women-perfume"
+  },
+  {
+    "Name": "Dior Addict 2 for women",
+    "Brand": "Dior",
+    "Year": "2005",
+    "rating": "4.05",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/dior-addict-2-dior-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/dior-addict-2-dior-for-women.webp",
+    "Gender": "women",
+    "Price": "49",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "High",
+    "Price Value": "okay",
+    "General Notes": [
+      "Grapefruit",
+      "Freesia",
+      "Orange",
+      "Bergamot",
+      "Pomegranate",
+      "Lotus",
+      "Watermelon",
+      "Pineapple",
+      "Lily-of-the-Valley",
+      "White Musk",
+      "Cedar",
+      "Sandalwood"
+    ],
+    "Main Accords": [
+      "citrus",
+      "floral",
+      "woody",
+      "fresh spicy",
+      "fruity",
+      "aquatic",
+      "ozonic",
+      "sweet"
+    ],
+    "Main Accords Percentage": {
+      "citrus": "Dominant",
+      "floral": "Prominent",
+      "woody": "Prominent",
+      "fresh spicy": "Moderate",
+      "fruity": "Moderate",
+      "aquatic": "Moderate",
+      "ozonic": "Moderate",
+      "sweet": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "summer",
+        "score": 1.952
+      },
+      {
+        "name": "spring",
+        "score": 1.63
+      },
+      {
+        "name": "fall",
+        "score": 0.603
+      },
+      {
+        "name": "winter",
+        "score": 0.469
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 2.165
+      },
+      {
+        "name": "professional",
+        "score": 1.269
+      },
+      {
+        "name": "night out",
+        "score": 0
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Grapefruit",
+          "imageUrl": "https://cdn.fragella.com/note_images/Grapefruit.png"
+        },
+        {
+          "name": "Freesia",
+          "imageUrl": "https://cdn.fragella.com/note_images/Freesia.png"
+        },
+        {
+          "name": "Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Pomegranate",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pomegranate.png"
+        },
+        {
+          "name": "Lotus",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lotus.png"
+        },
+        {
+          "name": "Watermelon",
+          "imageUrl": "https://cdn.fragella.com/note_images/Watermelon.png"
+        },
+        {
+          "name": "Pineapple",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pineapple.png"
+        },
+        {
+          "name": "Lily-of-the-Valley",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lily-of-the-valley.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "White Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/White%20Musk.png"
+        },
+        {
+          "name": "Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        },
+        {
+          "name": "Sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sandalwood.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/dior-addict-2-dior-for-women.jpg"
+    ],
+    "Purchase URL": "https://www.perfume.com/christian-dior/dior-addict-2/women-perfume"
+  },
+  {
+    "Name": "Givenchy",
+    "Brand": "Givenchy",
+    "Year": "2020",
+    "rating": "3.76",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/givenchy.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/givenchy.webp",
+    "Gender": "men",
+    "Price": "63.99",
+    "OilType": "Eau de Toilette",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "vetiver",
+      "grapefruit",
+      "cedar",
+      "tangerine",
+      "and coriander."
+    ],
+    "Main Accords": [
+      "citrus",
+      "white floral",
+      "green",
+      "gourmand",
+      "aromatic",
+      "fresh spicy",
+      "fresh",
+      "woody",
+      "floral"
+    ],
+    "Main Accords Percentage": {
+      "citrus": "Dominant",
+      "white floral": "Prominent",
+      "green": "Moderate",
+      "gourmand": "Moderate",
+      "aromatic": "Moderate",
+      "fresh spicy": "Moderate",
+      "fresh": "Moderate",
+      "woody": "Moderate",
+      "floral": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.69
+      },
+      {
+        "name": "summer",
+        "score": 1.834
+      },
+      {
+        "name": "fall",
+        "score": 0.405
+      },
+      {
+        "name": "winter",
+        "score": 0.315
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 2.231
+      },
+      {
+        "name": "casual",
+        "score": 1.665
+      },
+      {
+        "name": "night out",
+        "score": 0
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Petitgrain",
+          "imageUrl": "https://cdn.fragella.com/note_images/Petitgrain.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        },
+        {
+          "name": "Lemon",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lemon.png"
+        },
+        {
+          "name": "Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange.png"
+        },
+        {
+          "name": "Mandarin Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mandarin%20Orange.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Neroli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Neroli.png"
+        },
+        {
+          "name": "Orange Blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        },
+        {
+          "name": "Green Notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Green%20Notes.png"
+        },
+        {
+          "name": "Hedione",
+          "imageUrl": "https://cdn.fragella.com/note_images/Hedione.png"
+        },
+        {
+          "name": "Bitter Almond",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bitter%20Almond.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "White Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/White%20Musk.png"
+        },
+        {
+          "name": "Vetiver",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vetiver.png"
+        },
+        {
+          "name": "Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/122804.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/cologne/givenchy/givenchy/edt?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#122804"
+  },
+  {
+    "Name": "Only Givenchy for women",
+    "Brand": "Givenchy",
+    "Year": "2003",
+    "rating": "3.90",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/only-givenchy-givenchy-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/only-givenchy-givenchy-for-women.webp",
+    "Gender": "women",
+    "Price": "20",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "Low",
+    "Price Value": "okay",
+    "General Notes": [
+      "Green Notes",
+      "Mandarin Orange",
+      "Exotic floral notes",
+      "Jasmine",
+      "Green Notes",
+      "Musk",
+      "Sandalwood"
+    ],
+    "Main Accords": [
+      "green",
+      "floral",
+      "citrus",
+      "white floral",
+      "musky",
+      "powdery",
+      "woody"
+    ],
+    "Main Accords Percentage": {
+      "green": "Dominant",
+      "floral": "Dominant",
+      "citrus": "Dominant",
+      "white floral": "Prominent",
+      "musky": "Moderate",
+      "powdery": "Moderate",
+      "woody": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.495
+      },
+      {
+        "name": "summer",
+        "score": 1.45
+      },
+      {
+        "name": "fall",
+        "score": 0.963
+      },
+      {
+        "name": "winter",
+        "score": 0.35
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 2.254
+      },
+      {
+        "name": "casual",
+        "score": 1.416
+      },
+      {
+        "name": "night out",
+        "score": 0.513
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Green Notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Green%20Notes.png"
+        },
+        {
+          "name": "Mandarin Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mandarin%20Orange.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Exotic floral notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Exotic%20Floral%20Notes.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Green Notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Green%20Notes.png"
+        },
+        {
+          "name": "Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "Sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sandalwood.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/only-givenchy-givenchy-for-women.jpg"
+    ]
+  },
+  {
+    "Name": "Be Givenchy for women",
+    "Brand": "Givenchy",
+    "Year": "2009",
+    "rating": "3.95",
+    "Country": "",
+    "Image URL": "https://cdn.fragella.com/images/be-givenchy-givenchy-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/be-givenchy-givenchy-for-women.webp",
+    "Gender": "women",
+    "Price": "",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "Low",
+    "Price Value": "okay",
+    "General Notes": [
+      "Lime",
+      "Ginger",
+      "Cherry",
+      "Honeysuckle",
+      "Jasmine",
+      "Orange Blossom",
+      "Musk",
+      "Cedar",
+      "Amber"
+    ],
+    "Main Accords": [
+      "white floral",
+      "citrus",
+      "gourmand",
+      "sweet",
+      "warm spicy",
+      "cherry",
+      "fruity",
+      "woody"
+    ],
+    "Main Accords Percentage": {
+      "white floral": "Dominant",
+      "citrus": "Dominant",
+      "gourmand": "Moderate",
+      "sweet": "Moderate",
+      "warm spicy": "Moderate",
+      "cherry": "Moderate",
+      "fruity": "Moderate",
+      "woody": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "summer",
+        "score": 0.91
+      },
+      {
+        "name": "winter",
+        "score": 0.868
+      },
+      {
+        "name": "fall",
+        "score": 0.844
+      },
+      {
+        "name": "spring",
+        "score": 0.819
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 1.173
+      },
+      {
+        "name": "professional",
+        "score": 1.036
+      },
+      {
+        "name": "night out",
+        "score": 0.448
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Lime",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lime.png"
+        },
+        {
+          "name": "Ginger",
+          "imageUrl": "https://cdn.fragella.com/note_images/Ginger.png"
+        },
+        {
+          "name": "Cherry",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cherry.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Honeysuckle",
+          "imageUrl": "https://cdn.fragella.com/note_images/Honeysuckle.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "Orange Blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        },
+        {
+          "name": "Amber",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amber.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/be-givenchy-givenchy-for-women.jpg"
+    ],
+    "Purchase URL": "https://www.nordstrom.com/brands/givenchy--290/women"
+  },
+  {
+    "Name": "My Givenchy for women",
+    "Brand": "Givenchy",
+    "Year": "2005",
+    "rating": "3.94",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/my-givenchy-givenchy-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/my-givenchy-givenchy-for-women.webp",
+    "Gender": "women",
+    "Price": "",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "Low",
+    "Price Value": "okay",
+    "General Notes": [
+      "Pear",
+      "Red Currant",
+      "Orange",
+      "Cassia",
+      "Mimosa",
+      "Lily-of-the-Valley",
+      "Violet",
+      "Vetiver",
+      "White Musk",
+      "Patchouli"
+    ],
+    "Main Accords": [
+      "fruity",
+      "sweet",
+      "fresh",
+      "aromatic",
+      "woody",
+      "soft spicy",
+      "green",
+      "powdery",
+      "earthy",
+      "citrus"
+    ],
+    "Main Accords Percentage": {
+      "fruity": "Dominant",
+      "sweet": "Prominent",
+      "fresh": "Prominent",
+      "aromatic": "Moderate",
+      "woody": "Moderate",
+      "soft spicy": "Moderate",
+      "green": "Moderate",
+      "powdery": "Moderate",
+      "earthy": "Moderate",
+      "citrus": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.126
+      },
+      {
+        "name": "summer",
+        "score": 1.614
+      },
+      {
+        "name": "fall",
+        "score": 1.015
+      },
+      {
+        "name": "winter",
+        "score": 0.441
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 2.386
+      },
+      {
+        "name": "casual",
+        "score": 1.65
+      },
+      {
+        "name": "night out",
+        "score": 0
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Pear",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pear.png"
+        },
+        {
+          "name": "Red Currant",
+          "imageUrl": "https://cdn.fragella.com/note_images/Red%20Currant.png"
+        },
+        {
+          "name": "Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange.png"
+        },
+        {
+          "name": "Cassia",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cassia.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Mimosa",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mimosa.png"
+        },
+        {
+          "name": "Lily-of-the-Valley",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lily-of-the-valley.png"
+        },
+        {
+          "name": "Violet",
+          "imageUrl": "https://cdn.fragella.com/note_images/Violet.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Vetiver",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vetiver.png"
+        },
+        {
+          "name": "White Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/White%20Musk.png"
+        },
+        {
+          "name": "Patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/my-givenchy-givenchy-for-women.jpg"
+    ],
+    "Purchase URL": "https://www.nordstrom.com/brands/givenchy--290/women"
+  },
+  {
+    "Name": "Absolutely Givenchy for women",
+    "Brand": "Givenchy",
+    "Year": "2006",
+    "rating": "4.10",
+    "Country": "",
+    "Image URL": "https://cdn.fragella.com/images/absolutely-givenchy-givenchy-for-women.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/absolutely-givenchy-givenchy-for-women.webp",
+    "Gender": "women",
+    "Price": "49",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "Low",
+    "Price Value": "okay",
+    "General Notes": [
+      "cactus",
+      "cardamom",
+      "pear",
+      "pineapple",
+      "pink pepper",
+      "muguet",
+      "passionfruit",
+      "peony",
+      "rose",
+      "water lily",
+      "ambroxan",
+      "musk",
+      "sandalwood",
+      "white musk",
+      "woodsy notes"
+    ],
+    "Main Accords": [
+      "fruity",
+      "sweet",
+      "fresh",
+      "floral",
+      "musky",
+      "green",
+      "tropical",
+      "powdery"
+    ],
+    "Main Accords Percentage": {
+      "fruity": "Dominant",
+      "sweet": "Dominant",
+      "fresh": "Prominent",
+      "floral": "Prominent",
+      "musky": "Moderate",
+      "green": "Moderate",
+      "tropical": "Moderate",
+      "powdery": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 1.934
+      },
+      {
+        "name": "summer",
+        "score": 1.546
+      },
+      {
+        "name": "fall",
+        "score": 0.558
+      },
+      {
+        "name": "winter",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 1.734
+      },
+      {
+        "name": "professional",
+        "score": 0.798
+      },
+      {
+        "name": "night out",
+        "score": 0.558
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "cactus",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cactus.png"
+        },
+        {
+          "name": "cardamom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cardamom.png"
+        },
+        {
+          "name": "pear",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pear.png"
+        },
+        {
+          "name": "pineapple",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pineapple.png"
+        },
+        {
+          "name": "pink pepper",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pink%20Pepper.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "muguet",
+          "imageUrl": "https://cdn.fragella.com/note_images/Muguet.png"
+        },
+        {
+          "name": "passionfruit",
+          "imageUrl": "https://cdn.fragella.com/note_images/Passionfruit.png"
+        },
+        {
+          "name": "peony",
+          "imageUrl": "https://cdn.fragella.com/note_images/Peony.png"
+        },
+        {
+          "name": "rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        },
+        {
+          "name": "water lily",
+          "imageUrl": "https://cdn.fragella.com/note_images/Water%20Lily.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "ambroxan",
+          "imageUrl": "https://cdn.fragella.com/note_images/Ambroxan.png"
+        },
+        {
+          "name": "musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sandalwood.png"
+        },
+        {
+          "name": "white musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/White%20Musk.png"
+        },
+        {
+          "name": "woodsy notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Woodsy%20Notes.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/absolutely-givenchy-givenchy-for-women.jpg"
+    ],
+    "Purchase URL": "https://www.perfume.com/givenchy/absolutely-givenchy/women-perfume"
+  },
+  {
+    "Name": "Guerlain Paris Lhomme Ideal Edt",
+    "Brand": "Guerlain",
+    "Year": "2014",
+    "rating": "4.17",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/guerlain-paris-lhomme-ideal-edt.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/guerlain-paris-lhomme-ideal-edt.webp",
+    "Gender": "Men",
+    "Price": "65.00",
+    "OilType": "Eau de Toilette",
+    "Longevity": "Long Lasting",
+    "Sillage": "Moderate",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "Citruses",
+      "Orange Blossom",
+      "Rosemary",
+      "Bitter Orange",
+      "Almond",
+      "Tonka Bean",
+      "Leather",
+      "Cedar",
+      "Vetiver"
+    ],
+    "Main Accords": [
+      "almond",
+      "citrus",
+      "aromatic",
+      "sweet",
+      "woody",
+      "nutty",
+      "vanilla",
+      "gourmand",
+      "leather",
+      "fruity",
+      "amber"
+    ],
+    "Main Accords Percentage": {
+      "almond": "Dominant",
+      "citrus": "Dominant",
+      "aromatic": "Dominant",
+      "sweet": "Dominant",
+      "woody": "Dominant",
+      "nutty": "Prominent",
+      "vanilla": "Prominent",
+      "gourmand": "Prominent",
+      "leather": "Prominent",
+      "fruity": "Prominent",
+      "amber": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "winter",
+        "score": 1.671
+      },
+      {
+        "name": "spring",
+        "score": 1.453
+      },
+      {
+        "name": "fall",
+        "score": 1.31
+      },
+      {
+        "name": "summer",
+        "score": 0.93
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 2.184
+      },
+      {
+        "name": "night out",
+        "score": 1.483
+      },
+      {
+        "name": "casual",
+        "score": 1.347
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Citruses",
+          "imageUrl": "https://cdn.fragella.com/note_images/Citruses.png"
+        },
+        {
+          "name": "Orange Blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        },
+        {
+          "name": "Rosemary",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rosemary.png"
+        },
+        {
+          "name": "Bitter Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bitter%20Orange.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Almond",
+          "imageUrl": "https://cdn.fragella.com/note_images/Almond.png"
+        },
+        {
+          "name": "Tonka Bean",
+          "imageUrl": "https://cdn.fragella.com/note_images/Tonka%20Bean.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Leather",
+          "imageUrl": "https://cdn.fragella.com/note_images/Leather.png"
+        },
+        {
+          "name": "Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        },
+        {
+          "name": "Vetiver",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vetiver.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://www.olfactoryfactoryllc.com/cdn/shop/files/Untitled-1-56.jpg"
+    ],
+    "Purchase URL": "https://www.olfactoryfactoryllc.com/products/guerlain-paris-lhomme-ideal-edt?bg_ref=vCnDBaZWFf&utm_source=vCnDBaZWFf&utm_medium=affiliate&utm_campaign=Affiliate+Program"
+  },
+  {
+    "Name": "Guerlain",
+    "Brand": "Guerlain",
+    "Year": "2017",
+    "rating": "4.18",
+    "Country": "",
+    "Image URL": "https://cdn.fragella.com/images/guerlain.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/guerlain.webp",
+    "Gender": "women",
+    "Price": "219.99",
+    "OilType": "",
+    "Longevity": "Long Lasting",
+    "Sillage": "Strong",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "Lavender",
+      "Bergamot",
+      "Iris",
+      "Jasmine Sambac",
+      "Rose",
+      "Tahitian Vanilla",
+      "Coumarin",
+      "Australian Sandalwood",
+      "Licorice",
+      "Benzoin",
+      "Patchouli"
+    ],
+    "Main Accords": [
+      "vanilla",
+      "gourmand",
+      "lavender",
+      "woody",
+      "aromatic",
+      "powdery",
+      "balsamic",
+      "sweet",
+      "warm spicy",
+      "fresh spicy",
+      "iris"
+    ],
+    "Main Accords Percentage": {
+      "vanilla": "Dominant",
+      "gourmand": "Dominant",
+      "lavender": "Prominent",
+      "woody": "Prominent",
+      "aromatic": "Prominent",
+      "powdery": "Prominent",
+      "balsamic": "Moderate",
+      "sweet": "Moderate",
+      "warm spicy": "Moderate",
+      "fresh spicy": "Moderate",
+      "iris": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "winter",
+        "score": 2.35
+      },
+      {
+        "name": "fall",
+        "score": 1.062
+      },
+      {
+        "name": "spring",
+        "score": 0.476
+      },
+      {
+        "name": "summer",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 1.56
+      },
+      {
+        "name": "night out",
+        "score": 1.132
+      },
+      {
+        "name": "casual",
+        "score": 0.354
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Lavender",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lavender.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Iris",
+          "imageUrl": "https://cdn.fragella.com/note_images/Iris.png"
+        },
+        {
+          "name": "Jasmine Sambac",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine%20Sambac.png"
+        },
+        {
+          "name": "Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Tahitian Vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Tahitian%20Vanilla.png"
+        },
+        {
+          "name": "Coumarin",
+          "imageUrl": "https://cdn.fragella.com/note_images/Coumarin.png"
+        },
+        {
+          "name": "Australian Sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Australian%20Sandalwood.png"
+        },
+        {
+          "name": "Licorice",
+          "imageUrl": "https://cdn.fragella.com/note_images/Licorice.png"
+        },
+        {
+          "name": "Benzoin",
+          "imageUrl": "https://cdn.fragella.com/note_images/Benzoin.png"
+        },
+        {
+          "name": "Patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/474529.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/guerlain/guerlain/abeille-royale-day-cream-age-defying-set-advanced-youth-watery-oil-5ml-honey-treatment-day-cream-50ml-honey-treatment-night-cream-15ml-3pcs-bag?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#474529"
+  },
+  {
+    "Name": "Petit Guerlain unisex",
+    "Brand": "Guerlain",
+    "Year": "1994",
+    "rating": "3.96",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/petit-guerlain-guerlain-unisex.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/petit-guerlain-guerlain-unisex.webp",
+    "Gender": "unisex",
+    "Price": "49",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "Low",
+    "Price Value": "okay",
+    "General Notes": [
+      "Lavender",
+      "Citruses",
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange",
+      "Mimosa",
+      "Jasmine",
+      "Rose",
+      "Tonka Bean",
+      "Vanilla"
+    ],
+    "Main Accords": [
+      "citrus",
+      "gourmand",
+      "yellow floral",
+      "lavender",
+      "aromatic",
+      "floral",
+      "powdery",
+      "fresh spicy",
+      "sweet",
+      "fresh",
+      "vanilla"
+    ],
+    "Main Accords Percentage": {
+      "citrus": "Dominant",
+      "gourmand": "Dominant",
+      "yellow floral": "Prominent",
+      "lavender": "Prominent",
+      "aromatic": "Moderate",
+      "floral": "Moderate",
+      "powdery": "Moderate",
+      "fresh spicy": "Moderate",
+      "sweet": "Moderate",
+      "fresh": "Moderate",
+      "vanilla": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.444
+      },
+      {
+        "name": "summer",
+        "score": 1.5
+      },
+      {
+        "name": "winter",
+        "score": 0.414
+      },
+      {
+        "name": "fall",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 2.151
+      },
+      {
+        "name": "professional",
+        "score": 1.786
+      },
+      {
+        "name": "night out",
+        "score": 0.322
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Lavender",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lavender.png"
+        },
+        {
+          "name": "Citruses",
+          "imageUrl": "https://cdn.fragella.com/note_images/Citruses.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        },
+        {
+          "name": "Lemon",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lemon.png"
+        },
+        {
+          "name": "Mandarin Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mandarin%20Orange.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Mimosa",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mimosa.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Tonka Bean",
+          "imageUrl": "https://cdn.fragella.com/note_images/Tonka%20Bean.png"
+        },
+        {
+          "name": "Vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://d2k6fvhyk5xgx.cloudfront.net/images/petit-guerlain-guerlain-unisex.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancex.com/products/guerlain/"
+  },
+  {
+    "Name": "Guerlain Eau De Guerlain",
+    "Brand": "Guerlain",
+    "Year": "1974",
+    "rating": "4.26",
+    "Country": "",
+    "Image URL": "https://cdn.fragella.com/images/guerlain-eau-de-guerlain.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/guerlain-eau-de-guerlain.webp",
+    "Gender": "unisex",
+    "Price": "160.99",
+    "OilType": "Eau de Cologne",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "low",
+    "Popularity": "Medium",
+    "Price Value": "okay",
+    "General Notes": [
+      "Lavender",
+      "Caraway",
+      "Mint",
+      "Neroli",
+      "Bergamot"
+    ],
+    "Main Accords": [
+      "citrus",
+      "aromatic",
+      "fresh spicy",
+      "green",
+      "floral",
+      "mossy",
+      "fresh"
+    ],
+    "Main Accords Percentage": {
+      "citrus": "Dominant",
+      "aromatic": "Dominant",
+      "fresh spicy": "Dominant",
+      "green": "Prominent",
+      "floral": "Moderate",
+      "mossy": "Moderate",
+      "fresh": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.988
+      },
+      {
+        "name": "summer",
+        "score": 1.848
+      },
+      {
+        "name": "fall",
+        "score": 0
+      },
+      {
+        "name": "winter",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 2.332
+      },
+      {
+        "name": "casual",
+        "score": 1.662
+      },
+      {
+        "name": "night out",
+        "score": 0
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Lemon",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lemon.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        },
+        {
+          "name": "Basil",
+          "imageUrl": "https://cdn.fragella.com/note_images/Basil.png"
+        },
+        {
+          "name": "Fruity Notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Fruity%20Notes.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        },
+        {
+          "name": "Mint",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mint.png"
+        },
+        {
+          "name": "Caraway",
+          "imageUrl": "https://cdn.fragella.com/note_images/Caraway.png"
+        },
+        {
+          "name": "Lavender",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lavender.png"
+        },
+        {
+          "name": "Carnation",
+          "imageUrl": "https://cdn.fragella.com/note_images/Carnation.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "Sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sandalwood.png"
+        },
+        {
+          "name": "Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        },
+        {
+          "name": "Patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Oakmoss",
+          "imageUrl": "https://cdn.fragella.com/note_images/Oakmoss.png"
+        },
+        {
+          "name": "Neroli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Neroli.png"
+        },
+        {
+          "name": "Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "Amber",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amber.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/353665.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/fragrances/guerlain/guerlain-eau-de-guerlain/cologne?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#353665"
+  },
+  {
+    "Name": "Vetiver Guerlain",
+    "Brand": "Guerlain",
+    "Year": "2000",
+    "rating": "4.41",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/vetiver-guerlain.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/vetiver-guerlain.webp",
+    "Gender": "men",
+    "Price": "154.99",
+    "OilType": "Eau de Toilette",
+    "Longevity": "Long Lasting",
+    "Sillage": "Moderate",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "good_value",
+    "General Notes": [
+      "fresh and outdoorsy",
+      "a blend of vetiver",
+      "wood",
+      "tobacco and spice."
+    ],
+    "Main Accords": [
+      "aromatic",
+      "citrus",
+      "woody",
+      "earthy",
+      "fresh spicy",
+      "gourmand",
+      "tobacco",
+      "warm spicy",
+      "floral",
+      "sweet",
+      "green"
+    ],
+    "Main Accords Percentage": {
+      "aromatic": "Dominant",
+      "citrus": "Dominant",
+      "woody": "Dominant",
+      "earthy": "Prominent",
+      "fresh spicy": "Prominent",
+      "gourmand": "Moderate",
+      "tobacco": "Moderate",
+      "warm spicy": "Moderate",
+      "floral": "Moderate",
+      "sweet": "Moderate",
+      "green": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 2.294
+      },
+      {
+        "name": "fall",
+        "score": 1.672
+      },
+      {
+        "name": "summer",
+        "score": 1.13
+      },
+      {
+        "name": "winter",
+        "score": 1.04
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 2.653
+      },
+      {
+        "name": "casual",
+        "score": 1.372
+      },
+      {
+        "name": "night out",
+        "score": 0.384
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        },
+        {
+          "name": "Tobacco",
+          "imageUrl": "https://cdn.fragella.com/note_images/Tobacco.png"
+        },
+        {
+          "name": "Lemon",
+          "imageUrl": "https://cdn.fragella.com/note_images/Lemon.png"
+        },
+        {
+          "name": "Nutmeg",
+          "imageUrl": "https://cdn.fragella.com/note_images/Nutmeg.png"
+        },
+        {
+          "name": "Neroli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Neroli.png"
+        },
+        {
+          "name": "Coriander",
+          "imageUrl": "https://cdn.fragella.com/note_images/Coriander.png"
+        },
+        {
+          "name": "Mandarin Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mandarin%20Orange.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Vetiver",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vetiver.png"
+        },
+        {
+          "name": "Pepper",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pepper.png"
+        },
+        {
+          "name": "Carnation",
+          "imageUrl": "https://cdn.fragella.com/note_images/Carnation.png"
+        },
+        {
+          "name": "Sage",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sage.png"
+        },
+        {
+          "name": "Sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sandalwood.png"
+        },
+        {
+          "name": "Orris Root",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orris%20Root.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Vetiver",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vetiver.png"
+        },
+        {
+          "name": "Oakmoss",
+          "imageUrl": "https://cdn.fragella.com/note_images/Oakmoss.png"
+        },
+        {
+          "name": "Leather",
+          "imageUrl": "https://cdn.fragella.com/note_images/Leather.png"
+        },
+        {
+          "name": "Myrrh",
+          "imageUrl": "https://cdn.fragella.com/note_images/Myrrh.png"
+        },
+        {
+          "name": "Civet",
+          "imageUrl": "https://cdn.fragella.com/note_images/Civet.png"
+        },
+        {
+          "name": "Tonka Bean",
+          "imageUrl": "https://cdn.fragella.com/note_images/Tonka%20Bean.png"
+        },
+        {
+          "name": "Amber",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amber.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/434597.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/cologne/guerlain/vetiver-guerlain/edt?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#434597"
+  },
+  {
+    "Name": "Lancome",
+    "Brand": "Lancome",
+    "Year": "2019",
+    "rating": "4.22",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/lancome.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/lancome.webp",
+    "Gender": "women",
+    "Price": "95.99",
+    "OilType": "",
+    "Longevity": "Moderate",
+    "Sillage": "Moderate",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "grasse rose",
+      "cedar",
+      "jasmine",
+      "mirabilis",
+      "musk",
+      "orange blossom",
+      "birch",
+      "licorice",
+      "patchouli",
+      "sandalwood"
+    ],
+    "Main Accords": [
+      "gourmand",
+      "rose",
+      "sweet",
+      "white floral",
+      "musky",
+      "fruity",
+      "cherry",
+      "powdery"
+    ],
+    "Main Accords Percentage": {
+      "gourmand": "Prominent",
+      "rose": "Subtle",
+      "sweet": "Subtle",
+      "white floral": "Subtle",
+      "musky": "Subtle",
+      "fruity": "Subtle",
+      "cherry": "Subtle",
+      "powdery": "Subtle"
+    },
+    "Season Ranking": [
+      {
+        "name": "fall",
+        "score": 0.018
+      },
+      {
+        "name": "spring",
+        "score": 0
+      },
+      {
+        "name": "summer",
+        "score": 0
+      },
+      {
+        "name": "winter",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "night out",
+        "score": 0.018
+      },
+      {
+        "name": "casual",
+        "score": 0.018
+      },
+      {
+        "name": "professional",
+        "score": 0.012
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "grasse rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Grasse%20Rose.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        },
+        {
+          "name": "jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "mirabilis",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mirabilis.png"
+        },
+        {
+          "name": "musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "orange blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "birch",
+          "imageUrl": "https://cdn.fragella.com/note_images/Birch.png"
+        },
+        {
+          "name": "cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        },
+        {
+          "name": "licorice",
+          "imageUrl": "https://cdn.fragella.com/note_images/Licorice.png"
+        },
+        {
+          "name": "patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        },
+        {
+          "name": "sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sandalwood.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/451058.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/lancome/lancome/bocage-trio-gentle-caress-deodorant-roll-on-3x50ml-1.69oz-travel?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#451058"
+  },
+  {
+    "Name": "Lancome Idole",
+    "Brand": "Lancome",
+    "Year": "2019",
+    "rating": "4.06",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/lancome-idole.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/lancome-idole.webp",
+    "Gender": "women",
+    "Price": "161.99",
+    "OilType": "Eau de Parfum",
+    "Longevity": "Long Lasting",
+    "Sillage": "Moderate",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "Pear",
+      "Bergamot",
+      "Turkish Rose",
+      "Indian Jasmine",
+      "White Musk"
+    ],
+    "Main Accords": [
+      "rose",
+      "musky",
+      "fruity",
+      "sweet",
+      "white floral",
+      "powdery",
+      "floral",
+      "citrus",
+      "aquatic",
+      "fresh"
+    ],
+    "Main Accords Percentage": {
+      "rose": "Dominant",
+      "musky": "Dominant",
+      "fruity": "Prominent",
+      "sweet": "Prominent",
+      "white floral": "Prominent",
+      "powdery": "Moderate",
+      "floral": "Moderate",
+      "citrus": "Moderate",
+      "aquatic": "Moderate",
+      "vanilla": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 1.142
+      },
+      {
+        "name": "summer",
+        "score": 1.048
+      },
+      {
+        "name": "fall",
+        "score": 0.72
+      },
+      {
+        "name": "winter",
+        "score": 0.45
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 1.78
+      },
+      {
+        "name": "night out",
+        "score": 1.07
+      },
+      {
+        "name": "professional",
+        "score": 0.848
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Pear",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pear.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        },
+        {
+          "name": "Pink Pepper",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pink%20Pepper.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "White Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/White%20Musk.png"
+        },
+        {
+          "name": "Vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla.png"
+        },
+        {
+          "name": "Patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        },
+        {
+          "name": "Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/386798.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/lancome/lancome-idole/eau-de-parfum?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#386798"
+  },
+  {
+    "Name": "Lancome Variety",
+    "Brand": "Lancome",
+    "Year": "1995",
+    "rating": "4.05",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/lancome-variety.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/lancome-variety.webp",
+    "Gender": "women",
+    "Price": "69.99",
+    "OilType": "Eau de Parfum",
+    "Longevity": "Long Lasting",
+    "Sillage": "Strong",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "Passionflower",
+      "Jasmine",
+      "Vetiver",
+      "Gardenia",
+      "Vanille"
+    ],
+    "Main Accords": [
+      "yellow floral",
+      "gourmand",
+      "white floral",
+      "powdery",
+      "sweet",
+      "floral",
+      "vanilla",
+      "fruity",
+      "green",
+      "tuberose",
+      "animalic"
+    ],
+    "Main Accords Percentage": {
+      "yellow floral": "Dominant",
+      "gourmand": "Dominant",
+      "white floral": "Dominant",
+      "powdery": "Prominent",
+      "sweet": "Prominent",
+      "floral": "Prominent",
+      "vanilla": "Prominent",
+      "fruity": "Moderate",
+      "green": "Moderate",
+      "tuberose": "Moderate",
+      "animalic": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "spring",
+        "score": 1.192
+      },
+      {
+        "name": "winter",
+        "score": 0.603
+      },
+      {
+        "name": "summer",
+        "score": 0.354
+      },
+      {
+        "name": "fall",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "professional",
+        "score": 0.987
+      },
+      {
+        "name": "casual",
+        "score": 0.948
+      },
+      {
+        "name": "night out",
+        "score": 0.469
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Narcissus",
+          "imageUrl": "https://cdn.fragella.com/note_images/Narcissus.png"
+        },
+        {
+          "name": "Datura",
+          "imageUrl": "https://cdn.fragella.com/note_images/Datura.png"
+        },
+        {
+          "name": "Peach",
+          "imageUrl": "https://cdn.fragella.com/note_images/Peach.png"
+        },
+        {
+          "name": "Plum",
+          "imageUrl": "https://cdn.fragella.com/note_images/Plum.png"
+        },
+        {
+          "name": "Himalayan Poppy",
+          "imageUrl": "https://cdn.fragella.com/note_images/Himalayan%20Poppy.png"
+        },
+        {
+          "name": "Mandarin Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mandarin%20Orange.png"
+        },
+        {
+          "name": "Black Currant",
+          "imageUrl": "https://cdn.fragella.com/note_images/Black%20Currant.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        },
+        {
+          "name": "Green Notes",
+          "imageUrl": "https://cdn.fragella.com/note_images/Green%20Notes.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Mimosa",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mimosa.png"
+        },
+        {
+          "name": "Vanilla Flower",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla%20Flower.png"
+        },
+        {
+          "name": "Tuberose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Tuberose.png"
+        },
+        {
+          "name": "Ylang-Ylang",
+          "imageUrl": "https://cdn.fragella.com/note_images/Ylang-ylang.png"
+        },
+        {
+          "name": "Orange Blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        },
+        {
+          "name": "Jasmine",
+          "imageUrl": "https://cdn.fragella.com/note_images/Jasmine.png"
+        },
+        {
+          "name": "Freesia",
+          "imageUrl": "https://cdn.fragella.com/note_images/Freesia.png"
+        },
+        {
+          "name": "Heliotrope",
+          "imageUrl": "https://cdn.fragella.com/note_images/Heliotrope.png"
+        },
+        {
+          "name": "Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        },
+        {
+          "name": "Leather",
+          "imageUrl": "https://cdn.fragella.com/note_images/Leather.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla.png"
+        },
+        {
+          "name": "Orange Blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        },
+        {
+          "name": "Amber",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amber.png"
+        },
+        {
+          "name": "Tonka Bean",
+          "imageUrl": "https://cdn.fragella.com/note_images/Tonka%20Bean.png"
+        },
+        {
+          "name": "Musk",
+          "imageUrl": "https://cdn.fragella.com/note_images/Musk.png"
+        },
+        {
+          "name": "Cedar",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cedar.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/408652.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/lancome/lancome-variety/4-piece-mini-variety-with-la-vie-est-belle-and-tresor-and-miracle-and-idole-and-all-are-eau-de-parfum-minis?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#408652"
+  },
+  {
+    "Name": "Lancome Santal Kardamon",
+    "Brand": "Lancome",
+    "Year": "2018",
+    "rating": "3.91",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/lancome-santal-kardamon.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/lancome-santal-kardamon.webp",
+    "Gender": "unisex",
+    "Price": "452.99",
+    "OilType": "Eau de Parfum",
+    "Longevity": "Long Lasting",
+    "Sillage": "Strong",
+    "Confidence": "low",
+    "Popularity": "Medium",
+    "Price Value": "overpriced",
+    "General Notes": [
+      "mandarin orange",
+      "bergamot",
+      "amberwood",
+      "vanilla",
+      "sanalwood"
+    ],
+    "Main Accords": [
+      "woody",
+      "warm spicy",
+      "powdery",
+      "leather",
+      "vanilla",
+      "aromatic",
+      "amber",
+      "citrus",
+      "white floral",
+      "smoky"
+    ],
+    "Main Accords Percentage": {
+      "woody": "Dominant",
+      "warm spicy": "Dominant",
+      "powdery": "Prominent",
+      "leather": "Moderate",
+      "vanilla": "Moderate",
+      "aromatic": "Moderate",
+      "amber": "Moderate",
+      "citrus": "Moderate",
+      "white floral": "Moderate",
+      "smoky": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "winter",
+        "score": 2.604
+      },
+      {
+        "name": "fall",
+        "score": 2.2
+      },
+      {
+        "name": "spring",
+        "score": 0.878
+      },
+      {
+        "name": "summer",
+        "score": 0.54
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "night out",
+        "score": 2.32
+      },
+      {
+        "name": "professional",
+        "score": 2.082
+      },
+      {
+        "name": "casual",
+        "score": 0.486
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Pink Pepper",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pink%20Pepper.png"
+        },
+        {
+          "name": "Mandarin Orange",
+          "imageUrl": "https://cdn.fragella.com/note_images/Mandarin%20Orange.png"
+        },
+        {
+          "name": "Bergamot",
+          "imageUrl": "https://cdn.fragella.com/note_images/Bergamot.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Cardamom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cardamom.png"
+        },
+        {
+          "name": "Liquor",
+          "imageUrl": "https://cdn.fragella.com/note_images/Liquor.png"
+        },
+        {
+          "name": "Orange Blossom",
+          "imageUrl": "https://cdn.fragella.com/note_images/Orange%20Blossom.png"
+        },
+        {
+          "name": "Neroli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Neroli.png"
+        },
+        {
+          "name": "Pepper",
+          "imageUrl": "https://cdn.fragella.com/note_images/Pepper.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Sandalwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Sandalwood.png"
+        },
+        {
+          "name": "Vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla.png"
+        },
+        {
+          "name": "Leather",
+          "imageUrl": "https://cdn.fragella.com/note_images/Leather.png"
+        },
+        {
+          "name": "Amberwood",
+          "imageUrl": "https://cdn.fragella.com/note_images/Amberwood.png"
+        },
+        {
+          "name": "Cashmeran",
+          "imageUrl": "https://cdn.fragella.com/note_images/Cashmeran.png"
+        },
+        {
+          "name": "Birch",
+          "imageUrl": "https://cdn.fragella.com/note_images/Birch.png"
+        },
+        {
+          "name": "Patchouli",
+          "imageUrl": "https://cdn.fragella.com/note_images/Patchouli.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/317082.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/fragrances/lancome/lancome-santal-kardamon/eau-de-parfum?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#317082"
+  },
+  {
+    "Name": "Lancome Idole Nectar",
+    "Brand": "Lancome",
+    "Year": "2022",
+    "rating": "4.06",
+    "Country": "France",
+    "Image URL": "https://cdn.fragella.com/images/lancome-idole-nectar.jpg",
+    "Image URL Transparent": "https://cdn.fragella.com/images/lancome-idole-nectar.webp",
+    "Gender": "women",
+    "Price": "160.99",
+    "OilType": "Eau de Parfum",
+    "Longevity": "Long Lasting",
+    "Sillage": "Moderate",
+    "Confidence": "high",
+    "Popularity": "Very high",
+    "Price Value": "okay",
+    "General Notes": [
+      "rose",
+      "turkish rose",
+      "caramel",
+      "popcorn",
+      "vanilla"
+    ],
+    "Main Accords": [
+      "rose",
+      "gourmand",
+      "vanilla",
+      "caramel",
+      "sweet",
+      "floral"
+    ],
+    "Main Accords Percentage": {
+      "rose": "Dominant",
+      "gourmand": "Dominant",
+      "vanilla": "Prominent",
+      "caramel": "Prominent",
+      "sweet": "Moderate",
+      "floral": "Moderate"
+    },
+    "Season Ranking": [
+      {
+        "name": "winter",
+        "score": 0.666
+      },
+      {
+        "name": "spring",
+        "score": 0.51
+      },
+      {
+        "name": "summer",
+        "score": 0
+      },
+      {
+        "name": "fall",
+        "score": 0
+      }
+    ],
+    "Occasion Ranking": [
+      {
+        "name": "casual",
+        "score": 0.681
+      },
+      {
+        "name": "night out",
+        "score": 0.518
+      },
+      {
+        "name": "professional",
+        "score": 0
+      }
+    ],
+    "Notes": {
+      "Top": [
+        {
+          "name": "Grasse Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Grasse%20Rose.png"
+        },
+        {
+          "name": "Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Rose.png"
+        },
+        {
+          "name": "Turkish Rose",
+          "imageUrl": "https://cdn.fragella.com/note_images/Turkish%20Rose.png"
+        }
+      ],
+      "Middle": [
+        {
+          "name": "Caramel",
+          "imageUrl": "https://cdn.fragella.com/note_images/Caramel.png"
+        },
+        {
+          "name": "Popcorn",
+          "imageUrl": "https://cdn.fragella.com/note_images/Popcorn.png"
+        }
+      ],
+      "Base": [
+        {
+          "name": "Vanilla",
+          "imageUrl": "https://cdn.fragella.com/note_images/Vanilla.png"
+        }
+      ]
+    },
+    "Image Fallbacks": [
+      "https://cdn.fragrancenet.com/images/photos/600x600/447676.jpg"
+    ],
+    "Purchase URL": "https://www.fragrancenet.com/perfume/lancome/lancome-idole-nectar/eau-de-parfum?mv_pc=LS&utm_campaign=MmJMBbLy6ow&utm_medium=Affiliate&utm_source=LS#447676"
+  }
+]

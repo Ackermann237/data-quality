@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --red:     #c8102e;
+  --red-dim: rgba(200,16,46,0.15);
+  --surface: #16161f;
+  --surface2: #1e1e2a;
+  --border:  rgba(255,255,255,0.07);
+  --text-1:  #f1f0ee;
+  --text-2:  rgba(241,240,238,0.55);
+  --text-3:  rgba(241,240,238,0.25);
+  --green:   #4ade80;
+  --blue:    #60a5fa;
+  --amber:   #fb923c;
+  --purple:  #a78bfa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: #0a0a0f;
+  color: var(--text-1);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 4px; }
+
+input, select, textarea {
+  background: var(--surface2);
+  border: 0.5px solid var(--border);
+  color: var(--text-1);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+input:focus, select:focus { border-color: rgba(255,255,255,0.2); }
+select option { background: #1e1e2a; }
+
+.mono { font-family: 'DM Mono', monospace; }
